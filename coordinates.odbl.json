@@ -1,0 +1,7011 @@
+{
+  "dataset": "MichiMeguri independent OSM station coordinates",
+  "status": "review-representative-points-not-field-verified",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors; 道の駅ノート（OSM照合・抽出）; みちめぐり（ID照合・加工）",
+  "source_url": "https://michinoeki.puchi-tool.com/search-index.json",
+  "source_about": "https://michinoeki.puchi-tool.com/about/",
+  "retrieved": "2027-01-02",
+  "registry_date": "2026-09-04",
+  "osm_extract_date": null,
+  "source_sha256": "c85d98c3ca879fdaf3cb131d703ec9dec253659ff78b314dd57397458c0260a7",
+  "coordinates": [
+    {
+      "station_id": "jp-rs-01-001",
+      "source_id": "0001",
+      "lat": 43.24671,
+      "lon": 141.8046
+    },
+    {
+      "station_id": "jp-rs-01-002",
+      "source_id": "0002",
+      "lat": 43.52527,
+      "lon": 142.18867
+    },
+    {
+      "station_id": "jp-rs-01-003",
+      "source_id": "0003",
+      "lat": 43.16904,
+      "lon": 142.57271
+    },
+    {
+      "station_id": "jp-rs-01-004",
+      "source_id": "0004",
+      "lat": 42.99043,
+      "lon": 144.18953
+    },
+    {
+      "station_id": "jp-rs-01-005",
+      "source_id": "0005",
+      "lat": 44.55824,
+      "lon": 142.32007
+    },
+    {
+      "station_id": "jp-rs-01-006",
+      "source_id": "0006",
+      "lat": 41.89479,
+      "lon": 140.13923
+    },
+    {
+      "station_id": "jp-rs-01-007",
+      "source_id": "0007",
+      "lat": 42.85591,
+      "lon": 141.09697
+    },
+    {
+      "station_id": "jp-rs-01-008",
+      "source_id": "0008",
+      "lat": 44.71403,
+      "lon": 141.7924
+    },
+    {
+      "station_id": "jp-rs-01-009",
+      "source_id": "0009",
+      "lat": 42.55893,
+      "lon": 143.29921
+    },
+    {
+      "station_id": "jp-rs-01-010",
+      "source_id": "0010",
+      "lat": 43.49232,
+      "lon": 144.44746
+    },
+    {
+      "station_id": "jp-rs-01-011",
+      "source_id": "0011",
+      "lat": 44.72913,
+      "lon": 142.25768
+    },
+    {
+      "station_id": "jp-rs-01-012",
+      "source_id": "0012",
+      "lat": 44.18503,
+      "lon": 143.59525
+    },
+    {
+      "station_id": "jp-rs-01-013",
+      "source_id": "0013",
+      "lat": 42.98345,
+      "lon": 140.51679
+    },
+    {
+      "station_id": "jp-rs-01-014",
+      "source_id": "0014",
+      "lat": 43.05766,
+      "lon": 144.84355
+    },
+    {
+      "station_id": "jp-rs-01-015",
+      "source_id": "0015",
+      "lat": 43.75091,
+      "lon": 141.87542
+    },
+    {
+      "station_id": "jp-rs-01-016",
+      "source_id": "0016",
+      "lat": 42.22067,
+      "lon": 142.63531
+    },
+    {
+      "station_id": "jp-rs-01-017",
+      "source_id": "0017",
+      "lat": 41.91672,
+      "lon": 140.21622
+    },
+    {
+      "station_id": "jp-rs-01-018",
+      "source_id": "0018",
+      "lat": 42.68656,
+      "lon": 140.01289
+    },
+    {
+      "station_id": "jp-rs-01-019",
+      "source_id": "0019",
+      "lat": 42.21256,
+      "lon": 139.87678
+    },
+    {
+      "station_id": "jp-rs-01-020",
+      "source_id": "0020",
+      "lat": 44.32869,
+      "lon": 143.37442
+    },
+    {
+      "station_id": "jp-rs-01-021",
+      "source_id": "0021",
+      "lat": 42.09954,
+      "lon": 140.56772
+    },
+    {
+      "station_id": "jp-rs-01-022",
+      "source_id": "0022",
+      "lat": 43.7535,
+      "lon": 143.50083
+    },
+    {
+      "station_id": "jp-rs-01-023",
+      "source_id": "0023",
+      "lat": 42.0115,
+      "lon": 140.10632
+    },
+    {
+      "station_id": "jp-rs-01-024",
+      "source_id": "0024",
+      "lat": 43.43285,
+      "lon": 141.88883
+    },
+    {
+      "station_id": "jp-rs-01-025",
+      "source_id": "0025",
+      "lat": 44.13752,
+      "lon": 141.65497
+    },
+    {
+      "station_id": "jp-rs-01-026",
+      "source_id": "0026",
+      "lat": 44.87818,
+      "lon": 142.63131
+    },
+    {
+      "station_id": "jp-rs-01-027",
+      "source_id": "0027",
+      "lat": 44.46936,
+      "lon": 143.11726
+    },
+    {
+      "station_id": "jp-rs-01-028",
+      "source_id": "0028",
+      "lat": 43.14446,
+      "lon": 144.14516
+    },
+    {
+      "station_id": "jp-rs-01-029",
+      "source_id": "0029",
+      "lat": 42.97502,
+      "lon": 143.18179
+    },
+    {
+      "station_id": "jp-rs-01-030",
+      "source_id": "0030",
+      "lat": 44.87729,
+      "lon": 142.21313
+    },
+    {
+      "station_id": "jp-rs-01-031",
+      "source_id": "0031",
+      "lat": 41.80845,
+      "lon": 140.09498
+    },
+    {
+      "station_id": "jp-rs-01-032",
+      "source_id": "0032",
+      "lat": 43.16537,
+      "lon": 140.38562
+    },
+    {
+      "station_id": "jp-rs-01-033",
+      "source_id": "0033",
+      "lat": 42.69254,
+      "lon": 143.12726
+    },
+    {
+      "station_id": "jp-rs-01-034",
+      "source_id": "0034",
+      "lat": 42.94934,
+      "lon": 141.71669
+    },
+    {
+      "station_id": "jp-rs-01-035",
+      "source_id": "0035",
+      "lat": 42.87704,
+      "lon": 142.44206
+    },
+    {
+      "station_id": "jp-rs-01-036",
+      "source_id": "0036",
+      "lat": 42.5587,
+      "lon": 140.89899
+    },
+    {
+      "station_id": "jp-rs-01-037",
+      "source_id": "0037",
+      "lat": 42.79939,
+      "lon": 140.7027
+    },
+    {
+      "station_id": "jp-rs-01-038",
+      "source_id": "0038",
+      "lat": 41.60123,
+      "lon": 140.33677
+    },
+    {
+      "station_id": "jp-rs-01-039",
+      "source_id": "0039",
+      "lat": 41.4795,
+      "lon": 140.25572
+    },
+    {
+      "station_id": "jp-rs-01-040",
+      "source_id": "0040",
+      "lat": 42.36034,
+      "lon": 142.3155
+    },
+    {
+      "station_id": "jp-rs-01-041",
+      "source_id": "0041",
+      "lat": 43.14428,
+      "lon": 143.23947
+    },
+    {
+      "station_id": "jp-rs-01-042",
+      "source_id": "0042",
+      "lat": 44.19687,
+      "lon": 143.09087
+    },
+    {
+      "station_id": "jp-rs-01-043",
+      "source_id": "0043",
+      "lat": 43.66246,
+      "lon": 141.89375
+    },
+    {
+      "station_id": "jp-rs-01-044",
+      "source_id": "0044",
+      "lat": 42.34178,
+      "lon": 140.94352
+    },
+    {
+      "station_id": "jp-rs-01-045",
+      "source_id": "0045",
+      "lat": 43.84436,
+      "lon": 142.4895
+    },
+    {
+      "station_id": "jp-rs-01-046",
+      "source_id": "0046",
+      "lat": 43.18911,
+      "lon": 140.78865
+    },
+    {
+      "station_id": "jp-rs-01-047",
+      "source_id": "0047",
+      "lat": 44.36657,
+      "lon": 141.7073
+    },
+    {
+      "station_id": "jp-rs-01-048",
+      "source_id": "0048",
+      "lat": 44.09991,
+      "lon": 143.82351
+    },
+    {
+      "station_id": "jp-rs-01-049",
+      "source_id": "0049",
+      "lat": 44.13131,
+      "lon": 143.71884
+    },
+    {
+      "station_id": "jp-rs-01-050",
+      "source_id": "0050",
+      "lat": 44.58312,
+      "lon": 142.95957
+    },
+    {
+      "station_id": "jp-rs-01-051",
+      "source_id": "0051",
+      "lat": 45.32914,
+      "lon": 142.1773
+    },
+    {
+      "station_id": "jp-rs-01-052",
+      "source_id": "0052",
+      "lat": 44.1151,
+      "lon": 142.13876
+    },
+    {
+      "station_id": "jp-rs-01-053",
+      "source_id": "0053",
+      "lat": 43.50306,
+      "lon": 142.00616
+    },
+    {
+      "station_id": "jp-rs-01-054",
+      "source_id": "0054",
+      "lat": 42.67319,
+      "lon": 140.3802
+    },
+    {
+      "station_id": "jp-rs-01-055",
+      "source_id": "0055",
+      "lat": 43.62345,
+      "lon": 141.94096
+    },
+    {
+      "station_id": "jp-rs-01-056",
+      "source_id": "0056",
+      "lat": 43.2617,
+      "lon": 145.43844
+    },
+    {
+      "station_id": "jp-rs-01-057",
+      "source_id": "0057",
+      "lat": 43.45104,
+      "lon": 141.83512
+    },
+    {
+      "station_id": "jp-rs-01-058",
+      "source_id": "0058",
+      "lat": 41.77954,
+      "lon": 141.10153
+    },
+    {
+      "station_id": "jp-rs-01-059",
+      "source_id": "0059",
+      "lat": 42.12521,
+      "lon": 140.6677
+    },
+    {
+      "station_id": "jp-rs-01-060",
+      "source_id": "0060",
+      "lat": 44.01725,
+      "lon": 145.19207
+    },
+    {
+      "station_id": "jp-rs-01-061",
+      "source_id": "0061",
+      "lat": 42.63305,
+      "lon": 143.27175
+    },
+    {
+      "station_id": "jp-rs-01-062",
+      "source_id": "0062",
+      "lat": 42.47075,
+      "lon": 140.87516
+    },
+    {
+      "station_id": "jp-rs-01-063",
+      "source_id": "0063",
+      "lat": 43.75991,
+      "lon": 142.34845
+    },
+    {
+      "station_id": "jp-rs-01-064",
+      "source_id": "0064",
+      "lat": 42.97848,
+      "lon": 142.39778
+    },
+    {
+      "station_id": "jp-rs-01-065",
+      "source_id": "0065",
+      "lat": 44.33601,
+      "lon": 142.86816
+    },
+    {
+      "station_id": "jp-rs-01-066",
+      "source_id": "0066",
+      "lat": 43.46765,
+      "lon": 143.74257
+    },
+    {
+      "station_id": "jp-rs-01-067",
+      "source_id": "0067",
+      "lat": 43.93359,
+      "lon": 144.4528
+    },
+    {
+      "station_id": "jp-rs-01-068",
+      "source_id": "0068",
+      "lat": 43.69977,
+      "lon": 142.07017
+    },
+    {
+      "station_id": "jp-rs-01-069",
+      "source_id": "0069",
+      "lat": 44.80144,
+      "lon": 142.06704
+    },
+    {
+      "station_id": "jp-rs-01-070",
+      "source_id": "0070",
+      "lat": 42.74041,
+      "lon": 140.8847
+    },
+    {
+      "station_id": "jp-rs-01-071",
+      "source_id": "0071",
+      "lat": 44.88468,
+      "lon": 141.74821
+    },
+    {
+      "station_id": "jp-rs-01-072",
+      "source_id": "0072",
+      "lat": 42.4896,
+      "lon": 143.27368
+    },
+    {
+      "station_id": "jp-rs-01-073",
+      "source_id": "0073",
+      "lat": 43.64862,
+      "lon": 144.24801
+    },
+    {
+      "station_id": "jp-rs-01-074",
+      "source_id": "0074",
+      "lat": 42.76199,
+      "lon": 140.47915
+    },
+    {
+      "station_id": "jp-rs-01-075",
+      "source_id": "0075",
+      "lat": 42.57764,
+      "lon": 140.72231
+    },
+    {
+      "station_id": "jp-rs-01-076",
+      "source_id": "0076",
+      "lat": 43.91729,
+      "lon": 144.18849
+    },
+    {
+      "station_id": "jp-rs-01-077",
+      "source_id": "0077",
+      "lat": 42.57401,
+      "lon": 141.92542
+    },
+    {
+      "station_id": "jp-rs-01-078",
+      "source_id": "0078",
+      "lat": 43.54501,
+      "lon": 143.98002
+    },
+    {
+      "station_id": "jp-rs-01-079",
+      "source_id": "0079",
+      "lat": 43.09754,
+      "lon": 142.98866
+    },
+    {
+      "station_id": "jp-rs-01-080",
+      "source_id": "0080",
+      "lat": 43.86977,
+      "lon": 143.07628
+    },
+    {
+      "station_id": "jp-rs-01-081",
+      "source_id": "0081",
+      "lat": 43.24448,
+      "lon": 143.5466
+    },
+    {
+      "station_id": "jp-rs-01-082",
+      "source_id": "0082",
+      "lat": 42.83385,
+      "lon": 141.65907
+    },
+    {
+      "station_id": "jp-rs-01-083",
+      "source_id": "0083",
+      "lat": 43.69724,
+      "lon": 142.50879
+    },
+    {
+      "station_id": "jp-rs-01-084",
+      "source_id": "0084",
+      "lat": 42.89799,
+      "lon": 141.5881
+    },
+    {
+      "station_id": "jp-rs-01-085",
+      "source_id": "0085",
+      "lat": 42.88008,
+      "lon": 140.37008
+    },
+    {
+      "station_id": "jp-rs-01-086",
+      "source_id": "0086",
+      "lat": 42.76234,
+      "lon": 140.80782
+    },
+    {
+      "station_id": "jp-rs-01-087",
+      "source_id": "0087",
+      "lat": 43.76519,
+      "lon": 141.96588
+    },
+    {
+      "station_id": "jp-rs-01-088",
+      "source_id": "0088",
+      "lat": 42.52887,
+      "lon": 140.77855
+    },
+    {
+      "station_id": "jp-rs-01-089",
+      "source_id": "0089",
+      "lat": 43.16989,
+      "lon": 143.02511
+    },
+    {
+      "station_id": "jp-rs-01-090",
+      "source_id": "0090",
+      "lat": 44.09418,
+      "lon": 142.39134
+    },
+    {
+      "station_id": "jp-rs-01-091",
+      "source_id": "0091",
+      "lat": 44.31285,
+      "lon": 141.65643
+    },
+    {
+      "station_id": "jp-rs-01-092",
+      "source_id": "0092",
+      "lat": 43.13903,
+      "lon": 143.36718
+    },
+    {
+      "station_id": "jp-rs-01-093",
+      "source_id": "0093",
+      "lat": 42.85891,
+      "lon": 140.87085
+    },
+    {
+      "station_id": "jp-rs-01-094",
+      "source_id": "0094",
+      "lat": 43.59228,
+      "lon": 142.46398
+    },
+    {
+      "station_id": "jp-rs-01-095",
+      "source_id": "0095",
+      "lat": 44.56299,
+      "lon": 141.77811
+    },
+    {
+      "station_id": "jp-rs-01-096",
+      "source_id": "0096",
+      "lat": 44.06858,
+      "lon": 144.99048
+    },
+    {
+      "station_id": "jp-rs-01-097",
+      "source_id": "0097",
+      "lat": 43.91178,
+      "lon": 144.66414
+    },
+    {
+      "station_id": "jp-rs-01-098",
+      "source_id": "0098",
+      "lat": 43.79056,
+      "lon": 144.53445
+    },
+    {
+      "station_id": "jp-rs-01-099",
+      "source_id": "0099",
+      "lat": 44.2869,
+      "lon": 142.41401
+    },
+    {
+      "station_id": "jp-rs-01-100",
+      "source_id": "0100",
+      "lat": 42.79554,
+      "lon": 140.23198
+    },
+    {
+      "station_id": "jp-rs-01-101",
+      "source_id": "0101",
+      "lat": 42.66458,
+      "lon": 140.82217
+    },
+    {
+      "station_id": "jp-rs-01-102",
+      "source_id": "0102",
+      "lat": 44.02199,
+      "lon": 144.27409
+    },
+    {
+      "station_id": "jp-rs-01-103",
+      "source_id": "0103",
+      "lat": 41.42633,
+      "lon": 140.10643
+    },
+    {
+      "station_id": "jp-rs-01-104",
+      "source_id": "0104",
+      "lat": 43.12569,
+      "lon": 143.61325
+    },
+    {
+      "station_id": "jp-rs-01-105",
+      "source_id": "0105",
+      "lat": 42.69997,
+      "lon": 141.69398
+    },
+    {
+      "station_id": "jp-rs-01-106",
+      "source_id": "0106",
+      "lat": 42.81384,
+      "lon": 143.66397
+    },
+    {
+      "station_id": "jp-rs-01-107",
+      "source_id": "0107",
+      "lat": 43.21404,
+      "lon": 141.64294
+    },
+    {
+      "station_id": "jp-rs-01-108",
+      "source_id": "0108",
+      "lat": 42.93679,
+      "lon": 142.03805
+    },
+    {
+      "station_id": "jp-rs-01-109",
+      "source_id": "0109",
+      "lat": 43.53276,
+      "lon": 145.23691
+    },
+    {
+      "station_id": "jp-rs-01-110",
+      "source_id": "0110",
+      "lat": 41.92766,
+      "lon": 140.94503
+    },
+    {
+      "station_id": "jp-rs-01-111",
+      "source_id": "0111",
+      "lat": 45.41741,
+      "lon": 141.67768
+    },
+    {
+      "station_id": "jp-rs-01-112",
+      "source_id": "0112",
+      "lat": 43.05136,
+      "lon": 140.84484
+    },
+    {
+      "station_id": "jp-rs-01-113",
+      "source_id": "0113",
+      "lat": 41.67779,
+      "lon": 140.43546
+    },
+    {
+      "station_id": "jp-rs-01-114",
+      "source_id": "0114",
+      "lat": 42.02886,
+      "lon": 140.83044
+    },
+    {
+      "station_id": "jp-rs-01-115",
+      "source_id": "0115",
+      "lat": 43.84495,
+      "lon": 144.29484
+    },
+    {
+      "station_id": "jp-rs-01-116",
+      "source_id": "0116",
+      "lat": 43.17699,
+      "lon": 141.44867
+    },
+    {
+      "station_id": "jp-rs-01-117",
+      "source_id": "0117",
+      "lat": 43.40394,
+      "lon": 141.43216
+    },
+    {
+      "station_id": "jp-rs-01-118",
+      "source_id": "0118",
+      "lat": 41.92567,
+      "lon": 140.65737
+    },
+    {
+      "station_id": "jp-rs-01-119",
+      "source_id": "0119",
+      "lat": 43.5033,
+      "lon": 142.59688
+    },
+    {
+      "station_id": "jp-rs-01-120",
+      "source_id": "0120",
+      "lat": 45.12523,
+      "lon": 142.36071
+    },
+    {
+      "station_id": "jp-rs-01-121",
+      "source_id": "0121",
+      "lat": 42.87579,
+      "lon": 141.8187
+    },
+    {
+      "station_id": "jp-rs-01-122",
+      "source_id": "0122",
+      "lat": 44.02202,
+      "lon": 143.49646
+    },
+    {
+      "station_id": "jp-rs-01-123",
+      "source_id": "0123",
+      "lat": 43.94477,
+      "lon": 141.64863
+    },
+    {
+      "station_id": "jp-rs-01-124",
+      "source_id": "0124",
+      "lat": 43.2245,
+      "lon": 143.29167
+    },
+    {
+      "station_id": "jp-rs-01-125",
+      "source_id": "0125",
+      "lat": 42.93328,
+      "lon": 143.30098
+    },
+    {
+      "station_id": "jp-rs-01-126",
+      "source_id": "0126",
+      "lat": 44.17634,
+      "lon": 142.3927
+    },
+    {
+      "station_id": "jp-rs-01-127",
+      "source_id": "0127",
+      "lat": 43.34192,
+      "lon": 141.68015
+    },
+    {
+      "station_id": "jp-rs-01-128",
+      "source_id": "0128",
+      "lat": 43.26519,
+      "lon": 140.63891
+    },
+    {
+      "station_id": "jp-rs-02-001",
+      "source_id": "0129",
+      "lat": 40.71696,
+      "lon": 141.15536
+    },
+    {
+      "station_id": "jp-rs-02-002",
+      "source_id": "0130",
+      "lat": 40.45844,
+      "lon": 141.60828
+    },
+    {
+      "station_id": "jp-rs-02-003",
+      "source_id": "0131",
+      "lat": 40.58188,
+      "lon": 140.68779
+    },
+    {
+      "station_id": "jp-rs-02-004",
+      "source_id": "0132",
+      "lat": 41.16785,
+      "lon": 140.80507
+    },
+    {
+      "station_id": "jp-rs-02-005",
+      "source_id": "0133",
+      "lat": 41.27044,
+      "lon": 140.88836
+    },
+    {
+      "station_id": "jp-rs-02-006",
+      "source_id": "0134",
+      "lat": 40.42981,
+      "lon": 141.06859
+    },
+    {
+      "station_id": "jp-rs-02-007",
+      "source_id": "0135",
+      "lat": 40.55517,
+      "lon": 140.54883
+    },
+    {
+      "station_id": "jp-rs-02-008",
+      "source_id": "0136",
+      "lat": 40.58599,
+      "lon": 141.11835
+    },
+    {
+      "station_id": "jp-rs-02-009",
+      "source_id": "0137",
+      "lat": 40.38739,
+      "lon": 141.25582
+    },
+    {
+      "station_id": "jp-rs-02-010",
+      "source_id": "0138",
+      "lat": 40.71798,
+      "lon": 140.57984
+    },
+    {
+      "station_id": "jp-rs-02-011",
+      "source_id": "0139",
+      "lat": 41.04542,
+      "lon": 140.38439
+    },
+    {
+      "station_id": "jp-rs-02-012",
+      "source_id": "0140",
+      "lat": 41.14561,
+      "lon": 140.51399
+    },
+    {
+      "station_id": "jp-rs-02-013",
+      "source_id": "0141",
+      "lat": 40.40646,
+      "lon": 141.43052
+    },
+    {
+      "station_id": "jp-rs-02-014",
+      "source_id": "0142",
+      "lat": 40.78463,
+      "lon": 140.3223
+    },
+    {
+      "station_id": "jp-rs-02-015",
+      "source_id": "0143",
+      "lat": 40.89173,
+      "lon": 140.86139
+    },
+    {
+      "station_id": "jp-rs-02-016",
+      "source_id": "0144",
+      "lat": 40.48119,
+      "lon": 140.62245
+    },
+    {
+      "station_id": "jp-rs-02-017",
+      "source_id": "0145",
+      "lat": 40.63394,
+      "lon": 140.57777
+    },
+    {
+      "station_id": "jp-rs-02-018",
+      "source_id": "0146",
+      "lat": 41.08376,
+      "lon": 141.25704
+    },
+    {
+      "station_id": "jp-rs-02-019",
+      "source_id": "0147",
+      "lat": 41.25355,
+      "lon": 140.34669
+    },
+    {
+      "station_id": "jp-rs-02-020",
+      "source_id": "0148",
+      "lat": 41.1457,
+      "lon": 140.32078
+    },
+    {
+      "station_id": "jp-rs-02-021",
+      "source_id": "0149",
+      "lat": 40.78698,
+      "lon": 141.36202
+    },
+    {
+      "station_id": "jp-rs-02-022",
+      "source_id": "0150",
+      "lat": 40.57503,
+      "lon": 141.26521
+    },
+    {
+      "station_id": "jp-rs-02-023",
+      "source_id": "0151",
+      "lat": 40.73681,
+      "lon": 140.44253
+    },
+    {
+      "station_id": "jp-rs-02-024",
+      "source_id": "0152",
+      "lat": 40.74373,
+      "lon": 140.00033
+    },
+    {
+      "station_id": "jp-rs-02-025",
+      "source_id": "0153",
+      "lat": 40.7283,
+      "lon": 141.27472
+    },
+    {
+      "station_id": "jp-rs-02-026",
+      "source_id": "0154",
+      "lat": 41.1751,
+      "lon": 140.64103
+    },
+    {
+      "station_id": "jp-rs-02-027",
+      "source_id": "0155",
+      "lat": 40.60666,
+      "lon": 141.32455
+    },
+    {
+      "station_id": "jp-rs-02-028",
+      "source_id": "0156",
+      "lat": 40.57791,
+      "lon": 140.30025
+    },
+    {
+      "station_id": "jp-rs-03-001",
+      "source_id": "0157",
+      "lat": 39.48296,
+      "lon": 141.14158
+    },
+    {
+      "station_id": "jp-rs-03-002",
+      "source_id": "0158",
+      "lat": 39.00695,
+      "lon": 141.62646
+    },
+    {
+      "station_id": "jp-rs-03-003",
+      "source_id": "0159",
+      "lat": 39.65122,
+      "lon": 141.35395
+    },
+    {
+      "station_id": "jp-rs-03-004",
+      "source_id": "0160",
+      "lat": 40.27772,
+      "lon": 141.66606
+    },
+    {
+      "station_id": "jp-rs-03-005",
+      "source_id": "0161",
+      "lat": 39.17986,
+      "lon": 141.39582
+    },
+    {
+      "station_id": "jp-rs-03-006",
+      "source_id": "0162",
+      "lat": 39.84237,
+      "lon": 141.86274
+    },
+    {
+      "station_id": "jp-rs-03-007",
+      "source_id": "0163",
+      "lat": 40.11597,
+      "lon": 141.81867
+    },
+    {
+      "station_id": "jp-rs-03-008",
+      "source_id": "0164",
+      "lat": 39.73767,
+      "lon": 141.97175
+    },
+    {
+      "station_id": "jp-rs-03-009",
+      "source_id": "0165",
+      "lat": 39.91388,
+      "lon": 141.90338
+    },
+    {
+      "station_id": "jp-rs-03-010",
+      "source_id": "0166",
+      "lat": 39.09424,
+      "lon": 141.18136
+    },
+    {
+      "station_id": "jp-rs-03-011",
+      "source_id": "0167",
+      "lat": 39.87987,
+      "lon": 141.09923
+    },
+    {
+      "station_id": "jp-rs-03-012",
+      "source_id": "0168",
+      "lat": 40.1507,
+      "lon": 141.57347
+    },
+    {
+      "station_id": "jp-rs-03-013",
+      "source_id": "0169",
+      "lat": 39.34599,
+      "lon": 141.35162
+    },
+    {
+      "station_id": "jp-rs-03-014",
+      "source_id": "0170",
+      "lat": 39.55589,
+      "lon": 141.20626
+    },
+    {
+      "station_id": "jp-rs-03-015",
+      "source_id": "0171",
+      "lat": 39.53677,
+      "lon": 141.34087
+    },
+    {
+      "station_id": "jp-rs-03-016",
+      "source_id": "0172",
+      "lat": 39.47837,
+      "lon": 141.95352
+    },
+    {
+      "station_id": "jp-rs-03-017",
+      "source_id": "0173",
+      "lat": 39.33074,
+      "lon": 141.50084
+    },
+    {
+      "station_id": "jp-rs-03-018",
+      "source_id": "0174",
+      "lat": 39.12136,
+      "lon": 141.79912
+    },
+    {
+      "station_id": "jp-rs-03-019",
+      "source_id": "0175",
+      "lat": 39.30038,
+      "lon": 140.87586
+    },
+    {
+      "station_id": "jp-rs-03-020",
+      "source_id": "0176",
+      "lat": 39.98434,
+      "lon": 141.33956
+    },
+    {
+      "station_id": "jp-rs-03-021",
+      "source_id": "0177",
+      "lat": 39.96874,
+      "lon": 141.21339
+    },
+    {
+      "station_id": "jp-rs-03-022",
+      "source_id": "0178",
+      "lat": 39.70638,
+      "lon": 140.87475
+    },
+    {
+      "station_id": "jp-rs-03-023",
+      "source_id": "0179",
+      "lat": 39.38244,
+      "lon": 141.2223
+    },
+    {
+      "station_id": "jp-rs-03-024",
+      "source_id": "0180",
+      "lat": 38.94641,
+      "lon": 141.05291
+    },
+    {
+      "station_id": "jp-rs-03-025",
+      "source_id": "0181",
+      "lat": 40.24866,
+      "lon": 141.41723
+    },
+    {
+      "station_id": "jp-rs-03-026",
+      "source_id": "0182",
+      "lat": 38.89861,
+      "lon": 141.2724
+    },
+    {
+      "station_id": "jp-rs-03-027",
+      "source_id": "0183",
+      "lat": 39.64867,
+      "lon": 141.58906
+    },
+    {
+      "station_id": "jp-rs-03-028",
+      "source_id": "0184",
+      "lat": 39.63908,
+      "lon": 141.97003
+    },
+    {
+      "station_id": "jp-rs-03-029",
+      "source_id": "0185",
+      "lat": 39.87089,
+      "lon": 141.58959
+    },
+    {
+      "station_id": "jp-rs-03-030",
+      "source_id": "0186",
+      "lat": 40.18997,
+      "lon": 141.76466
+    },
+    {
+      "station_id": "jp-rs-03-031",
+      "source_id": "0187",
+      "lat": 39.25354,
+      "lon": 141.7823
+    },
+    {
+      "station_id": "jp-rs-03-032",
+      "source_id": "0188",
+      "lat": 38.99197,
+      "lon": 141.12148
+    },
+    {
+      "station_id": "jp-rs-03-033",
+      "source_id": "0189",
+      "lat": 38.93132,
+      "lon": 141.44846
+    },
+    {
+      "station_id": "jp-rs-03-034",
+      "source_id": "0190",
+      "lat": 39.36598,
+      "lon": 141.05601
+    },
+    {
+      "station_id": "jp-rs-03-035",
+      "source_id": "0191",
+      "lat": 40.00283,
+      "lon": 141.88551
+    },
+    {
+      "station_id": "jp-rs-03-038",
+      "source_id": "0194",
+      "lat": 39.84623,
+      "lon": 141.17331
+    },
+    {
+      "station_id": "jp-rs-03-039",
+      "source_id": "0195",
+      "lat": 39.43705,
+      "lon": 141.97314
+    },
+    {
+      "station_id": "jp-rs-04-001",
+      "source_id": "0196",
+      "lat": 37.98273,
+      "lon": 140.46655
+    },
+    {
+      "station_id": "jp-rs-04-002",
+      "source_id": "0197",
+      "lat": 38.61975,
+      "lon": 141.32548
+    },
+    {
+      "station_id": "jp-rs-04-003",
+      "source_id": "0198",
+      "lat": 38.52146,
+      "lon": 140.93829
+    },
+    {
+      "station_id": "jp-rs-04-004",
+      "source_id": "0199",
+      "lat": 38.79418,
+      "lon": 140.84526
+    },
+    {
+      "station_id": "jp-rs-04-005",
+      "source_id": "0200",
+      "lat": 38.8148,
+      "lon": 141.56319
+    },
+    {
+      "station_id": "jp-rs-04-006",
+      "source_id": "0201",
+      "lat": 38.42426,
+      "lon": 140.99259
+    },
+    {
+      "station_id": "jp-rs-04-007",
+      "source_id": "0202",
+      "lat": 38.62714,
+      "lon": 141.18815
+    },
+    {
+      "station_id": "jp-rs-04-008",
+      "source_id": "0203",
+      "lat": 38.70745,
+      "lon": 140.83326
+    },
+    {
+      "station_id": "jp-rs-04-009",
+      "source_id": "0204",
+      "lat": 38.74246,
+      "lon": 141.31638
+    },
+    {
+      "station_id": "jp-rs-04-010",
+      "source_id": "0205",
+      "lat": 38.501,
+      "lon": 141.29567
+    },
+    {
+      "station_id": "jp-rs-04-011",
+      "source_id": "0206",
+      "lat": 38.66483,
+      "lon": 141.16069
+    },
+    {
+      "station_id": "jp-rs-04-012",
+      "source_id": "0207",
+      "lat": 38.11885,
+      "lon": 140.71771
+    },
+    {
+      "station_id": "jp-rs-04-013",
+      "source_id": "0208",
+      "lat": 38.70769,
+      "lon": 141.32817
+    },
+    {
+      "station_id": "jp-rs-04-014",
+      "source_id": "0209",
+      "lat": 38.57988,
+      "lon": 140.95659
+    },
+    {
+      "station_id": "jp-rs-04-015",
+      "source_id": "0210",
+      "lat": 37.96887,
+      "lon": 140.80748
+    },
+    {
+      "station_id": "jp-rs-04-016",
+      "source_id": "0211",
+      "lat": 38.44608,
+      "lon": 141.44666
+    },
+    {
+      "station_id": "jp-rs-04-017",
+      "source_id": "0212",
+      "lat": 38.67851,
+      "lon": 141.44795
+    },
+    {
+      "station_id": "jp-rs-04-018",
+      "source_id": "0213",
+      "lat": 38.52018,
+      "lon": 141.46835
+    },
+    {
+      "station_id": "jp-rs-04-019",
+      "source_id": "0214",
+      "lat": 38.42424,
+      "lon": 141.18326
+    },
+    {
+      "station_id": "jp-rs-05-001",
+      "source_id": "0215",
+      "lat": 40.25116,
+      "lon": 140.37574
+    },
+    {
+      "station_id": "jp-rs-05-002",
+      "source_id": "0216",
+      "lat": 40.21611,
+      "lon": 140.25983
+    },
+    {
+      "station_id": "jp-rs-05-003",
+      "source_id": "0217",
+      "lat": 39.36287,
+      "lon": 140.01467
+    },
+    {
+      "station_id": "jp-rs-05-004",
+      "source_id": "0218",
+      "lat": 40.42142,
+      "lon": 140.62526
+    },
+    {
+      "station_id": "jp-rs-05-005",
+      "source_id": "0219",
+      "lat": 40.4213,
+      "lon": 139.94885
+    },
+    {
+      "station_id": "jp-rs-05-006",
+      "source_id": "0220",
+      "lat": 40.18168,
+      "lon": 140.78577
+    },
+    {
+      "station_id": "jp-rs-05-007",
+      "source_id": "0221",
+      "lat": 39.52198,
+      "lon": 140.37699
+    },
+    {
+      "station_id": "jp-rs-05-008",
+      "source_id": "0222",
+      "lat": 40.02165,
+      "lon": 140.08072
+    },
+    {
+      "station_id": "jp-rs-05-009",
+      "source_id": "0223",
+      "lat": 39.30086,
+      "lon": 140.28508
+    },
+    {
+      "station_id": "jp-rs-05-010",
+      "source_id": "0224",
+      "lat": 40.06339,
+      "lon": 140.29726
+    },
+    {
+      "station_id": "jp-rs-05-011",
+      "source_id": "0225",
+      "lat": 39.22021,
+      "lon": 139.90051
+    },
+    {
+      "station_id": "jp-rs-05-012",
+      "source_id": "0226",
+      "lat": 39.53861,
+      "lon": 140.53289
+    },
+    {
+      "station_id": "jp-rs-05-013",
+      "source_id": "0227",
+      "lat": 39.06516,
+      "lon": 140.46036
+    },
+    {
+      "station_id": "jp-rs-05-014",
+      "source_id": "0228",
+      "lat": 39.85697,
+      "lon": 140.00946
+    },
+    {
+      "station_id": "jp-rs-05-015",
+      "source_id": "0229",
+      "lat": 39.54268,
+      "lon": 140.05318
+    },
+    {
+      "station_id": "jp-rs-05-016",
+      "source_id": "0230",
+      "lat": 39.86457,
+      "lon": 140.0778
+    },
+    {
+      "station_id": "jp-rs-05-017",
+      "source_id": "0231",
+      "lat": 40.26457,
+      "lon": 140.02836
+    },
+    {
+      "station_id": "jp-rs-05-018",
+      "source_id": "0232",
+      "lat": 39.28885,
+      "lon": 140.62518
+    },
+    {
+      "station_id": "jp-rs-05-019",
+      "source_id": "0233",
+      "lat": 39.44304,
+      "lon": 140.0896
+    },
+    {
+      "station_id": "jp-rs-05-020",
+      "source_id": "0234",
+      "lat": 39.90152,
+      "lon": 140.45716
+    },
+    {
+      "station_id": "jp-rs-05-021",
+      "source_id": "0235",
+      "lat": 40.21976,
+      "lon": 140.58539
+    },
+    {
+      "station_id": "jp-rs-05-022",
+      "source_id": "0236",
+      "lat": 39.94738,
+      "lon": 140.14422
+    },
+    {
+      "station_id": "jp-rs-05-023",
+      "source_id": "0237",
+      "lat": 39.10932,
+      "lon": 140.2919
+    },
+    {
+      "station_id": "jp-rs-05-024",
+      "source_id": "0238",
+      "lat": 39.37949,
+      "lon": 140.56769
+    },
+    {
+      "station_id": "jp-rs-05-025",
+      "source_id": "0239",
+      "lat": 39.6189,
+      "lon": 140.36246
+    },
+    {
+      "station_id": "jp-rs-05-026",
+      "source_id": "0240",
+      "lat": 39.22631,
+      "lon": 140.52121
+    },
+    {
+      "station_id": "jp-rs-05-027",
+      "source_id": "0241",
+      "lat": 40.01536,
+      "lon": 139.95153
+    },
+    {
+      "station_id": "jp-rs-05-028",
+      "source_id": "0242",
+      "lat": 39.75231,
+      "lon": 140.0614
+    },
+    {
+      "station_id": "jp-rs-05-029",
+      "source_id": "0243",
+      "lat": 40.35664,
+      "lon": 140.78204
+    },
+    {
+      "station_id": "jp-rs-05-030",
+      "source_id": "0244",
+      "lat": 40.19755,
+      "lon": 140.3736
+    },
+    {
+      "station_id": "jp-rs-05-031",
+      "source_id": "0245",
+      "lat": 39.20084,
+      "lon": 140.41322
+    },
+    {
+      "station_id": "jp-rs-05-032",
+      "source_id": "0246",
+      "lat": 40.29545,
+      "lon": 140.82623
+    },
+    {
+      "station_id": "jp-rs-05-033",
+      "source_id": "0247",
+      "lat": 39.88191,
+      "lon": 139.84818
+    },
+    {
+      "station_id": "jp-rs-05-034",
+      "source_id": "0248",
+      "lat": 40.41771,
+      "lon": 140.85771
+    },
+    {
+      "station_id": "jp-rs-06-001",
+      "source_id": "0249",
+      "lat": 38.58751,
+      "lon": 139.87409
+    },
+    {
+      "station_id": "jp-rs-06-002",
+      "source_id": "0250",
+      "lat": 38.41314,
+      "lon": 140.32843
+    },
+    {
+      "station_id": "jp-rs-06-003",
+      "source_id": "0251",
+      "lat": 38.3989,
+      "lon": 140.27107
+    },
+    {
+      "station_id": "jp-rs-06-004",
+      "source_id": "0252",
+      "lat": 38.58033,
+      "lon": 139.55865
+    },
+    {
+      "station_id": "jp-rs-06-005",
+      "source_id": "0253",
+      "lat": 38.43615,
+      "lon": 140.0997
+    },
+    {
+      "station_id": "jp-rs-06-006",
+      "source_id": "0254",
+      "lat": 38.02593,
+      "lon": 139.99382
+    },
+    {
+      "station_id": "jp-rs-06-007",
+      "source_id": "0255",
+      "lat": 38.48701,
+      "lon": 140.38265
+    },
+    {
+      "station_id": "jp-rs-06-008",
+      "source_id": "0256",
+      "lat": 38.7285,
+      "lon": 140.16111
+    },
+    {
+      "station_id": "jp-rs-06-009",
+      "source_id": "0257",
+      "lat": 39.06034,
+      "lon": 139.87539
+    },
+    {
+      "station_id": "jp-rs-06-010",
+      "source_id": "0258",
+      "lat": 37.8774,
+      "lon": 139.98386
+    },
+    {
+      "station_id": "jp-rs-06-011",
+      "source_id": "0259",
+      "lat": 38.0723,
+      "lon": 139.73104
+    },
+    {
+      "station_id": "jp-rs-06-012",
+      "source_id": "0260",
+      "lat": 38.36785,
+      "lon": 140.21277
+    },
+    {
+      "station_id": "jp-rs-06-013",
+      "source_id": "0261",
+      "lat": 38.78201,
+      "lon": 139.84694
+    },
+    {
+      "station_id": "jp-rs-06-014",
+      "source_id": "0262",
+      "lat": 38.00687,
+      "lon": 140.2174
+    },
+    {
+      "station_id": "jp-rs-06-015",
+      "source_id": "0263",
+      "lat": 38.35453,
+      "lon": 140.38719
+    },
+    {
+      "station_id": "jp-rs-06-016",
+      "source_id": "0264",
+      "lat": 38.65728,
+      "lon": 140.36385
+    },
+    {
+      "station_id": "jp-rs-06-017",
+      "source_id": "0265",
+      "lat": 38.21764,
+      "lon": 140.09765
+    },
+    {
+      "station_id": "jp-rs-06-018",
+      "source_id": "0266",
+      "lat": 38.32772,
+      "lon": 140.16944
+    },
+    {
+      "station_id": "jp-rs-06-019",
+      "source_id": "0267",
+      "lat": 38.79467,
+      "lon": 139.98438
+    },
+    {
+      "station_id": "jp-rs-06-020",
+      "source_id": "0268",
+      "lat": 38.10893,
+      "lon": 140.04376
+    },
+    {
+      "station_id": "jp-rs-06-021",
+      "source_id": "0269",
+      "lat": 37.92234,
+      "lon": 140.13723
+    },
+    {
+      "station_id": "jp-rs-06-022",
+      "source_id": "0270",
+      "lat": 38.18965,
+      "lon": 140.31222
+    },
+    {
+      "station_id": "jp-rs-06-023",
+      "source_id": "0271",
+      "lat": 38.76016,
+      "lon": 140.43142
+    },
+    {
+      "station_id": "jp-rs-06-024",
+      "source_id": "0272",
+      "lat": 38.78128,
+      "lon": 140.31209
+    },
+    {
+      "station_id": "jp-rs-07-001",
+      "source_id": "0273",
+      "lat": 37.65525,
+      "lon": 140.33445
+    },
+    {
+      "station_id": "jp-rs-07-002",
+      "source_id": "0274",
+      "lat": 37.66785,
+      "lon": 140.57646
+    },
+    {
+      "station_id": "jp-rs-07-003",
+      "source_id": "0275",
+      "lat": 37.08653,
+      "lon": 139.72795
+    },
+    {
+      "station_id": "jp-rs-07-004",
+      "source_id": "0276",
+      "lat": 37.63608,
+      "lon": 140.48362
+    },
+    {
+      "station_id": "jp-rs-07-005",
+      "source_id": "0277",
+      "lat": 37.70164,
+      "lon": 139.87897
+    },
+    {
+      "station_id": "jp-rs-07-006",
+      "source_id": "0278",
+      "lat": 37.66488,
+      "lon": 140.04355
+    },
+    {
+      "station_id": "jp-rs-07-007",
+      "source_id": "0279",
+      "lat": 37.25016,
+      "lon": 140.99746
+    },
+    {
+      "station_id": "jp-rs-07-008",
+      "source_id": "0280",
+      "lat": 37.76078,
+      "lon": 140.94782
+    },
+    {
+      "station_id": "jp-rs-07-009",
+      "source_id": "0281",
+      "lat": 36.95,
+      "lon": 140.4148
+    },
+    {
+      "station_id": "jp-rs-07-010",
+      "source_id": "0282",
+      "lat": 37.52804,
+      "lon": 139.7222
+    },
+    {
+      "station_id": "jp-rs-07-011",
+      "source_id": "0283",
+      "lat": 37.56986,
+      "lon": 140.57747
+    },
+    {
+      "station_id": "jp-rs-07-012",
+      "source_id": "0284",
+      "lat": 37.58558,
+      "lon": 139.64261
+    },
+    {
+      "station_id": "jp-rs-07-013",
+      "source_id": "0285",
+      "lat": 37.47742,
+      "lon": 139.67002
+    },
+    {
+      "station_id": "jp-rs-07-014",
+      "source_id": "0286",
+      "lat": 37.22274,
+      "lon": 140.4187
+    },
+    {
+      "station_id": "jp-rs-07-015",
+      "source_id": "0287",
+      "lat": 37.23998,
+      "lon": 140.06337
+    },
+    {
+      "station_id": "jp-rs-07-016",
+      "source_id": "0288",
+      "lat": 37.63558,
+      "lon": 140.9835
+    },
+    {
+      "station_id": "jp-rs-07-017",
+      "source_id": "0289",
+      "lat": 37.20359,
+      "lon": 139.91631
+    },
+    {
+      "station_id": "jp-rs-07-018",
+      "source_id": "0290",
+      "lat": 37.25024,
+      "lon": 140.56036
+    },
+    {
+      "station_id": "jp-rs-07-019",
+      "source_id": "0291",
+      "lat": 37.10731,
+      "lon": 140.99387
+    },
+    {
+      "station_id": "jp-rs-07-020",
+      "source_id": "0292",
+      "lat": 37.56278,
+      "lon": 139.98684
+    },
+    {
+      "station_id": "jp-rs-07-021",
+      "source_id": "0293",
+      "lat": 37.09311,
+      "lon": 140.52953
+    },
+    {
+      "station_id": "jp-rs-07-022",
+      "source_id": "0294",
+      "lat": 37.06891,
+      "lon": 139.61566
+    },
+    {
+      "station_id": "jp-rs-07-023",
+      "source_id": "0295",
+      "lat": 37.24366,
+      "lon": 140.245
+    },
+    {
+      "station_id": "jp-rs-07-024",
+      "source_id": "0296",
+      "lat": 37.22173,
+      "lon": 139.54272
+    },
+    {
+      "station_id": "jp-rs-07-025",
+      "source_id": "0297",
+      "lat": 37.47186,
+      "lon": 139.52959
+    },
+    {
+      "station_id": "jp-rs-07-026",
+      "source_id": "0298",
+      "lat": 37.53468,
+      "lon": 140.59011
+    },
+    {
+      "station_id": "jp-rs-07-027",
+      "source_id": "0299",
+      "lat": 37.55738,
+      "lon": 139.86243
+    },
+    {
+      "station_id": "jp-rs-07-029",
+      "source_id": "0301",
+      "lat": 37.5376,
+      "lon": 140.10759
+    },
+    {
+      "station_id": "jp-rs-07-030",
+      "source_id": "0302",
+      "lat": 37.87264,
+      "lon": 140.54672
+    },
+    {
+      "station_id": "jp-rs-07-031",
+      "source_id": "0303",
+      "lat": 37.69754,
+      "lon": 140.73581
+    },
+    {
+      "station_id": "jp-rs-07-032",
+      "source_id": "0304",
+      "lat": 37.03353,
+      "lon": 139.39663
+    },
+    {
+      "station_id": "jp-rs-07-033",
+      "source_id": "0305",
+      "lat": 37.76706,
+      "lon": 140.58814
+    },
+    {
+      "station_id": "jp-rs-07-034",
+      "source_id": "0306",
+      "lat": 37.49633,
+      "lon": 140.99978
+    },
+    {
+      "station_id": "jp-rs-07-035",
+      "source_id": "0307",
+      "lat": 37.80451,
+      "lon": 140.41112
+    },
+    {
+      "station_id": "jp-rs-07-036",
+      "source_id": "0308",
+      "lat": 36.94461,
+      "lon": 140.90573
+    },
+    {
+      "station_id": "jp-rs-08-001",
+      "source_id": "0310",
+      "lat": 36.54482,
+      "lon": 140.3328
+    },
+    {
+      "station_id": "jp-rs-08-002",
+      "source_id": "0311",
+      "lat": 36.65567,
+      "lon": 140.27969
+    },
+    {
+      "station_id": "jp-rs-08-003",
+      "source_id": "0312",
+      "lat": 36.70605,
+      "lon": 140.50947
+    },
+    {
+      "station_id": "jp-rs-08-004",
+      "source_id": "0313",
+      "lat": 36.10237,
+      "lon": 139.79504
+    },
+    {
+      "station_id": "jp-rs-08-005",
+      "source_id": "0314",
+      "lat": 36.76835,
+      "lon": 140.35904
+    },
+    {
+      "station_id": "jp-rs-08-006",
+      "source_id": "0315",
+      "lat": 36.21657,
+      "lon": 139.9869
+    },
+    {
+      "station_id": "jp-rs-08-007",
+      "source_id": "0316",
+      "lat": 36.09586,
+      "lon": 140.40303
+    },
+    {
+      "station_id": "jp-rs-08-008",
+      "source_id": "0317",
+      "lat": 35.94655,
+      "lon": 140.58917
+    },
+    {
+      "station_id": "jp-rs-08-009",
+      "source_id": "0318",
+      "lat": 36.09529,
+      "lon": 139.75771
+    },
+    {
+      "station_id": "jp-rs-08-010",
+      "source_id": "0319",
+      "lat": 36.19209,
+      "lon": 139.79006
+    },
+    {
+      "station_id": "jp-rs-08-011",
+      "source_id": "0320",
+      "lat": 36.49217,
+      "lon": 140.61487
+    },
+    {
+      "station_id": "jp-rs-08-012",
+      "source_id": "0321",
+      "lat": 36.59671,
+      "lon": 140.40982
+    },
+    {
+      "station_id": "jp-rs-08-013",
+      "source_id": "0322",
+      "lat": 36.51044,
+      "lon": 140.5255
+    },
+    {
+      "station_id": "jp-rs-08-014",
+      "source_id": "0323",
+      "lat": 36.32318,
+      "lon": 139.99416
+    },
+    {
+      "station_id": "jp-rs-08-015",
+      "source_id": "0324",
+      "lat": 36.35607,
+      "lon": 140.27412
+    },
+    {
+      "station_id": "jp-rs-08-016",
+      "source_id": "0325",
+      "lat": 36.08313,
+      "lon": 139.98533
+    },
+    {
+      "station_id": "jp-rs-09-001",
+      "source_id": "0326",
+      "lat": 36.52811,
+      "lon": 140.17371
+    },
+    {
+      "station_id": "jp-rs-09-002",
+      "source_id": "0327",
+      "lat": 36.36789,
+      "lon": 139.96526
+    },
+    {
+      "station_id": "jp-rs-09-003",
+      "source_id": "0328",
+      "lat": 36.95525,
+      "lon": 139.89972
+    },
+    {
+      "station_id": "jp-rs-09-004",
+      "source_id": "0329",
+      "lat": 37.04115,
+      "lon": 140.01359
+    },
+    {
+      "station_id": "jp-rs-09-005",
+      "source_id": "0330",
+      "lat": 37.00038,
+      "lon": 139.98566
+    },
+    {
+      "station_id": "jp-rs-09-006",
+      "source_id": "0331",
+      "lat": 36.74767,
+      "lon": 140.15005
+    },
+    {
+      "station_id": "jp-rs-09-007",
+      "source_id": "0332",
+      "lat": 36.95432,
+      "lon": 140.1572
+    },
+    {
+      "station_id": "jp-rs-09-008",
+      "source_id": "0333",
+      "lat": 36.71562,
+      "lon": 140.03235
+    },
+    {
+      "station_id": "jp-rs-09-009",
+      "source_id": "0334",
+      "lat": 36.34386,
+      "lon": 139.57208
+    },
+    {
+      "station_id": "jp-rs-09-010",
+      "source_id": "0335",
+      "lat": 36.5525,
+      "lon": 140.05788
+    },
+    {
+      "station_id": "jp-rs-09-011",
+      "source_id": "0336",
+      "lat": 36.86259,
+      "lon": 140.08708
+    },
+    {
+      "station_id": "jp-rs-09-012",
+      "source_id": "0337",
+      "lat": 36.89933,
+      "lon": 139.96943
+    },
+    {
+      "station_id": "jp-rs-09-013",
+      "source_id": "0338",
+      "lat": 36.29683,
+      "lon": 139.62529
+    },
+    {
+      "station_id": "jp-rs-09-014",
+      "source_id": "0339",
+      "lat": 36.30821,
+      "lon": 139.76056
+    },
+    {
+      "station_id": "jp-rs-09-015",
+      "source_id": "0340",
+      "lat": 36.92988,
+      "lon": 139.68735
+    },
+    {
+      "station_id": "jp-rs-09-016",
+      "source_id": "0341",
+      "lat": 36.45514,
+      "lon": 139.80709
+    },
+    {
+      "station_id": "jp-rs-09-017",
+      "source_id": "0342",
+      "lat": 36.46648,
+      "lon": 139.74274
+    },
+    {
+      "station_id": "jp-rs-09-018",
+      "source_id": "0343",
+      "lat": 36.39665,
+      "lon": 139.88322
+    },
+    {
+      "station_id": "jp-rs-09-019",
+      "source_id": "0344",
+      "lat": 36.80543,
+      "lon": 139.92133
+    },
+    {
+      "station_id": "jp-rs-09-020",
+      "source_id": "0345",
+      "lat": 36.76467,
+      "lon": 139.78077
+    },
+    {
+      "station_id": "jp-rs-09-021",
+      "source_id": "0346",
+      "lat": 36.63266,
+      "lon": 139.83303
+    },
+    {
+      "station_id": "jp-rs-09-022",
+      "source_id": "0347",
+      "lat": 36.54312,
+      "lon": 140.0999
+    },
+    {
+      "station_id": "jp-rs-09-023",
+      "source_id": "0348",
+      "lat": 36.72479,
+      "lon": 139.68841
+    },
+    {
+      "station_id": "jp-rs-09-024",
+      "source_id": "0349",
+      "lat": 36.43124,
+      "lon": 140.07236
+    },
+    {
+      "station_id": "jp-rs-09-025",
+      "source_id": "0350",
+      "lat": 36.63311,
+      "lon": 140.05333
+    },
+    {
+      "station_id": "jp-rs-10-001",
+      "source_id": "0351",
+      "lat": 36.07998,
+      "lon": 138.78399
+    },
+    {
+      "station_id": "jp-rs-10-002",
+      "source_id": "0352",
+      "lat": 36.45788,
+      "lon": 139.1346
+    },
+    {
+      "station_id": "jp-rs-10-003",
+      "source_id": "0353",
+      "lat": 36.60764,
+      "lon": 138.63885
+    },
+    {
+      "station_id": "jp-rs-10-004",
+      "source_id": "0354",
+      "lat": 36.5481,
+      "lon": 138.95276
+    },
+    {
+      "station_id": "jp-rs-10-005",
+      "source_id": "0355",
+      "lat": 36.14303,
+      "lon": 139.04066
+    },
+    {
+      "station_id": "jp-rs-10-006",
+      "source_id": "0356",
+      "lat": 36.68695,
+      "lon": 139.10677
+    },
+    {
+      "station_id": "jp-rs-10-007",
+      "source_id": "0357",
+      "lat": 36.76443,
+      "lon": 138.96823
+    },
+    {
+      "station_id": "jp-rs-10-008",
+      "source_id": "0358",
+      "lat": 36.66189,
+      "lon": 139.12046
+    },
+    {
+      "station_id": "jp-rs-10-009",
+      "source_id": "0359",
+      "lat": 36.61479,
+      "lon": 138.59018
+    },
+    {
+      "station_id": "jp-rs-10-010",
+      "source_id": "0360",
+      "lat": 36.4913,
+      "lon": 139.27171
+    },
+    {
+      "station_id": "jp-rs-10-011",
+      "source_id": "0361",
+      "lat": 36.27289,
+      "lon": 139.07103
+    },
+    {
+      "station_id": "jp-rs-10-012",
+      "source_id": "0362",
+      "lat": 36.51477,
+      "lon": 139.01652
+    },
+    {
+      "station_id": "jp-rs-10-013",
+      "source_id": "0363",
+      "lat": 36.69762,
+      "lon": 138.98118
+    },
+    {
+      "station_id": "jp-rs-10-014",
+      "source_id": "0364",
+      "lat": 36.29946,
+      "lon": 138.76565
+    },
+    {
+      "station_id": "jp-rs-10-015",
+      "source_id": "0365",
+      "lat": 36.10951,
+      "lon": 138.89806
+    },
+    {
+      "station_id": "jp-rs-10-016",
+      "source_id": "0366",
+      "lat": 36.22407,
+      "lon": 138.80232
+    },
+    {
+      "station_id": "jp-rs-10-017",
+      "source_id": "0367",
+      "lat": 36.5524,
+      "lon": 139.37252
+    },
+    {
+      "station_id": "jp-rs-10-018",
+      "source_id": "0368",
+      "lat": 36.69613,
+      "lon": 138.90834
+    },
+    {
+      "station_id": "jp-rs-10-019",
+      "source_id": "0369",
+      "lat": 36.60916,
+      "lon": 138.83035
+    },
+    {
+      "station_id": "jp-rs-10-020",
+      "source_id": "0370",
+      "lat": 36.44114,
+      "lon": 139.0344
+    },
+    {
+      "station_id": "jp-rs-10-021",
+      "source_id": "0371",
+      "lat": 36.42354,
+      "lon": 139.12867
+    },
+    {
+      "station_id": "jp-rs-10-022",
+      "source_id": "0372",
+      "lat": 36.23383,
+      "lon": 138.91697
+    },
+    {
+      "station_id": "jp-rs-10-023",
+      "source_id": "0373",
+      "lat": 36.61264,
+      "lon": 139.06912
+    },
+    {
+      "station_id": "jp-rs-10-024",
+      "source_id": "0374",
+      "lat": 36.17817,
+      "lon": 138.74179
+    },
+    {
+      "station_id": "jp-rs-10-025",
+      "source_id": "0375",
+      "lat": 36.46912,
+      "lon": 139.09435
+    },
+    {
+      "station_id": "jp-rs-10-026",
+      "source_id": "0376",
+      "lat": 36.26426,
+      "lon": 139.29613
+    },
+    {
+      "station_id": "jp-rs-10-027",
+      "source_id": "0377",
+      "lat": 36.54804,
+      "lon": 138.68469
+    },
+    {
+      "station_id": "jp-rs-10-028",
+      "source_id": "0378",
+      "lat": 36.62267,
+      "lon": 138.9551
+    },
+    {
+      "station_id": "jp-rs-10-029",
+      "source_id": "0379",
+      "lat": 36.42444,
+      "lon": 138.79309
+    },
+    {
+      "station_id": "jp-rs-10-030",
+      "source_id": "0380",
+      "lat": 36.56998,
+      "lon": 138.73588
+    },
+    {
+      "station_id": "jp-rs-10-031",
+      "source_id": "0381",
+      "lat": 36.30821,
+      "lon": 139.09449
+    },
+    {
+      "station_id": "jp-rs-10-032",
+      "source_id": "0382",
+      "lat": 36.77241,
+      "lon": 139.22598
+    },
+    {
+      "station_id": "jp-rs-10-033",
+      "source_id": "0383",
+      "lat": 36.43966,
+      "lon": 139.05324
+    },
+    {
+      "station_id": "jp-rs-11-001",
+      "source_id": "0384",
+      "lat": 35.95422,
+      "lon": 139.01278
+    },
+    {
+      "station_id": "jp-rs-11-002",
+      "source_id": "0385",
+      "lat": 36.05224,
+      "lon": 139.28091
+    },
+    {
+      "station_id": "jp-rs-11-003",
+      "source_id": "0386",
+      "lat": 35.84822,
+      "lon": 139.76578
+    },
+    {
+      "station_id": "jp-rs-11-004",
+      "source_id": "0387",
+      "lat": 35.95003,
+      "lon": 138.93823
+    },
+    {
+      "station_id": "jp-rs-11-005",
+      "source_id": "0388",
+      "lat": 36.21842,
+      "lon": 139.2418
+    },
+    {
+      "station_id": "jp-rs-11-006",
+      "source_id": "0389",
+      "lat": 36.04858,
+      "lon": 139.03999
+    },
+    {
+      "station_id": "jp-rs-11-007",
+      "source_id": "0390",
+      "lat": 36.17044,
+      "lon": 139.64461
+    },
+    {
+      "station_id": "jp-rs-11-008",
+      "source_id": "0391",
+      "lat": 36.12167,
+      "lon": 139.22618
+    },
+    {
+      "station_id": "jp-rs-11-009",
+      "source_id": "0392",
+      "lat": 36.00505,
+      "lon": 138.97123
+    },
+    {
+      "station_id": "jp-rs-11-010",
+      "source_id": "0393",
+      "lat": 36.1514,
+      "lon": 139.28866
+    },
+    {
+      "station_id": "jp-rs-11-011",
+      "source_id": "0394",
+      "lat": 36.21489,
+      "lon": 139.36956
+    },
+    {
+      "station_id": "jp-rs-11-012",
+      "source_id": "0395",
+      "lat": 35.99756,
+      "lon": 139.0891
+    },
+    {
+      "station_id": "jp-rs-11-013",
+      "source_id": "0396",
+      "lat": 36.02444,
+      "lon": 139.76722
+    },
+    {
+      "station_id": "jp-rs-11-014",
+      "source_id": "0397",
+      "lat": 35.97714,
+      "lon": 139.13589
+    },
+    {
+      "station_id": "jp-rs-11-015",
+      "source_id": "0398",
+      "lat": 36.03667,
+      "lon": 139.45821
+    },
+    {
+      "station_id": "jp-rs-11-016",
+      "source_id": "0399",
+      "lat": 36.21132,
+      "lon": 139.66224
+    },
+    {
+      "station_id": "jp-rs-11-017",
+      "source_id": "0400",
+      "lat": 35.99712,
+      "lon": 139.79462
+    },
+    {
+      "station_id": "jp-rs-11-018",
+      "source_id": "0401",
+      "lat": 36.18844,
+      "lon": 139.51032
+    },
+    {
+      "station_id": "jp-rs-11-019",
+      "source_id": "0402",
+      "lat": 36.07708,
+      "lon": 139.10946
+    },
+    {
+      "station_id": "jp-rs-11-020",
+      "source_id": "0403",
+      "lat": 36.05215,
+      "lon": 139.20361
+    },
+    {
+      "station_id": "jp-rs-11-021",
+      "source_id": "0404",
+      "lat": 35.99303,
+      "lon": 139.5272
+    },
+    {
+      "station_id": "jp-rs-12-001",
+      "source_id": "0405",
+      "lat": 35.03766,
+      "lon": 139.83766
+    },
+    {
+      "station_id": "jp-rs-12-002",
+      "source_id": "0406",
+      "lat": 35.03395,
+      "lon": 139.89481
+    },
+    {
+      "station_id": "jp-rs-12-003",
+      "source_id": "0407",
+      "lat": 35.7585,
+      "lon": 140.10699
+    },
+    {
+      "station_id": "jp-rs-12-004",
+      "source_id": "0408",
+      "lat": 35.12848,
+      "lon": 139.8365
+    },
+    {
+      "station_id": "jp-rs-12-005",
+      "source_id": "0409",
+      "lat": 35.06415,
+      "lon": 140.07704
+    },
+    {
+      "station_id": "jp-rs-12-006",
+      "source_id": "0410",
+      "lat": 35.00863,
+      "lon": 139.97538
+    },
+    {
+      "station_id": "jp-rs-12-007",
+      "source_id": "0411",
+      "lat": 35.19784,
+      "lon": 140.06942
+    },
+    {
+      "station_id": "jp-rs-12-008",
+      "source_id": "0412",
+      "lat": 35.85747,
+      "lon": 140.02238
+    },
+    {
+      "station_id": "jp-rs-12-009",
+      "source_id": "0413",
+      "lat": 35.25483,
+      "lon": 140.25839
+    },
+    {
+      "station_id": "jp-rs-12-010",
+      "source_id": "0414",
+      "lat": 35.73215,
+      "lon": 140.47499
+    },
+    {
+      "station_id": "jp-rs-12-011",
+      "source_id": "0415",
+      "lat": 35.46394,
+      "lon": 140.10923
+    },
+    {
+      "station_id": "jp-rs-12-012",
+      "source_id": "0416",
+      "lat": 35.80616,
+      "lon": 140.47053
+    },
+    {
+      "station_id": "jp-rs-12-013",
+      "source_id": "0417",
+      "lat": 34.92952,
+      "lon": 139.95151
+    },
+    {
+      "station_id": "jp-rs-12-014",
+      "source_id": "0418",
+      "lat": 35.10058,
+      "lon": 139.85583
+    },
+    {
+      "station_id": "jp-rs-12-015",
+      "source_id": "0419",
+      "lat": 35.0577,
+      "lon": 139.8611
+    },
+    {
+      "station_id": "jp-rs-12-016",
+      "source_id": "0420",
+      "lat": 35.60158,
+      "lon": 140.50137
+    },
+    {
+      "station_id": "jp-rs-12-017",
+      "source_id": "0421",
+      "lat": 35.45709,
+      "lon": 140.20675
+    },
+    {
+      "station_id": "jp-rs-12-018",
+      "source_id": "0422",
+      "lat": 35.35352,
+      "lon": 140.30309
+    },
+    {
+      "station_id": "jp-rs-12-019",
+      "source_id": "0423",
+      "lat": 34.90618,
+      "lon": 139.87737
+    },
+    {
+      "station_id": "jp-rs-12-020",
+      "source_id": "0424",
+      "lat": 35.89628,
+      "lon": 140.50684
+    },
+    {
+      "station_id": "jp-rs-12-021",
+      "source_id": "0425",
+      "lat": 35.69525,
+      "lon": 140.40994
+    },
+    {
+      "station_id": "jp-rs-12-022",
+      "source_id": "0426",
+      "lat": 35.04267,
+      "lon": 140.02087
+    },
+    {
+      "station_id": "jp-rs-12-023",
+      "source_id": "0427",
+      "lat": 35.90029,
+      "lon": 140.38008
+    },
+    {
+      "station_id": "jp-rs-12-024",
+      "source_id": "0428",
+      "lat": 35.71795,
+      "lon": 140.67539
+    },
+    {
+      "station_id": "jp-rs-12-025",
+      "source_id": "0429",
+      "lat": 35.14308,
+      "lon": 139.84383
+    },
+    {
+      "station_id": "jp-rs-12-026",
+      "source_id": "0430",
+      "lat": 35.57746,
+      "lon": 140.38335
+    },
+    {
+      "station_id": "jp-rs-12-027",
+      "source_id": "0431",
+      "lat": 35.36006,
+      "lon": 140.05246
+    },
+    {
+      "station_id": "jp-rs-12-028",
+      "source_id": "0432",
+      "lat": 35.74929,
+      "lon": 139.91971
+    },
+    {
+      "station_id": "jp-rs-12-029",
+      "source_id": "0433",
+      "lat": 35.00069,
+      "lon": 139.9067
+    },
+    {
+      "station_id": "jp-rs-13-001",
+      "source_id": "0434",
+      "lat": 35.68648,
+      "lon": 139.3416
+    },
+    {
+      "station_id": "jp-rs-14-001",
+      "source_id": "0435",
+      "lat": 35.18662,
+      "lon": 139.01565
+    },
+    {
+      "station_id": "jp-rs-14-002",
+      "source_id": "0436",
+      "lat": 35.37951,
+      "lon": 139.03126
+    },
+    {
+      "station_id": "jp-rs-14-003",
+      "source_id": "0437",
+      "lat": 35.48274,
+      "lon": 139.27689
+    },
+    {
+      "station_id": "jp-rs-14-004",
+      "source_id": "0438",
+      "lat": 35.32581,
+      "lon": 139.11862
+    },
+    {
+      "station_id": "jp-rs-14-005",
+      "source_id": "0439",
+      "lat": 35.32027,
+      "lon": 139.37833
+    },
+    {
+      "station_id": "jp-rs-15-001",
+      "source_id": "0441",
+      "lat": 37.95723,
+      "lon": 139.2221
+    },
+    {
+      "station_id": "jp-rs-15-002",
+      "source_id": "0442",
+      "lat": 38.00241,
+      "lon": 139.37196
+    },
+    {
+      "station_id": "jp-rs-15-003",
+      "source_id": "0443",
+      "lat": 38.17249,
+      "lon": 139.46122
+    },
+    {
+      "station_id": "jp-rs-15-004",
+      "source_id": "0444",
+      "lat": 38.28274,
+      "lon": 139.52295
+    },
+    {
+      "station_id": "jp-rs-15-005",
+      "source_id": "0445",
+      "lat": 37.86573,
+      "lon": 139.0201
+    },
+    {
+      "station_id": "jp-rs-15-006",
+      "source_id": "0446",
+      "lat": 37.11367,
+      "lon": 138.00334
+    },
+    {
+      "station_id": "jp-rs-15-007",
+      "source_id": "0447",
+      "lat": 37.71769,
+      "lon": 139.36027
+    },
+    {
+      "station_id": "jp-rs-15-008",
+      "source_id": "0448",
+      "lat": 38.09194,
+      "lon": 139.5663
+    },
+    {
+      "station_id": "jp-rs-15-009",
+      "source_id": "0449",
+      "lat": 37.30501,
+      "lon": 138.82281
+    },
+    {
+      "station_id": "jp-rs-15-010",
+      "source_id": "0450",
+      "lat": 37.73776,
+      "lon": 139.3063
+    },
+    {
+      "station_id": "jp-rs-15-011",
+      "source_id": "0451",
+      "lat": 38.3751,
+      "lon": 139.45839
+    },
+    {
+      "station_id": "jp-rs-15-013",
+      "source_id": "0453",
+      "lat": 38.0633,
+      "lon": 139.45295
+    },
+    {
+      "station_id": "jp-rs-15-014",
+      "source_id": "0454",
+      "lat": 37.22426,
+      "lon": 138.98259
+    },
+    {
+      "station_id": "jp-rs-15-015",
+      "source_id": "0455",
+      "lat": 37.58226,
+      "lon": 138.75957
+    },
+    {
+      "station_id": "jp-rs-15-016",
+      "source_id": "0456",
+      "lat": 37.1326,
+      "lon": 138.61415
+    },
+    {
+      "station_id": "jp-rs-15-017",
+      "source_id": "0457",
+      "lat": 36.97996,
+      "lon": 137.64381
+    },
+    {
+      "station_id": "jp-rs-15-018",
+      "source_id": "0458",
+      "lat": 37.13849,
+      "lon": 138.76139
+    },
+    {
+      "station_id": "jp-rs-15-021",
+      "source_id": "0461",
+      "lat": 37.3559,
+      "lon": 139.05727
+    },
+    {
+      "station_id": "jp-rs-15-023",
+      "source_id": "0463",
+      "lat": 37.02694,
+      "lon": 138.22751
+    },
+    {
+      "station_id": "jp-rs-15-024",
+      "source_id": "0464",
+      "lat": 37.45965,
+      "lon": 139.00726
+    },
+    {
+      "station_id": "jp-rs-15-025",
+      "source_id": "0465",
+      "lat": 38.08391,
+      "lon": 138.43614
+    },
+    {
+      "station_id": "jp-rs-15-027",
+      "source_id": "0467",
+      "lat": 37.19923,
+      "lon": 138.68605
+    },
+    {
+      "station_id": "jp-rs-15-028",
+      "source_id": "0468",
+      "lat": 37.09561,
+      "lon": 138.47003
+    },
+    {
+      "station_id": "jp-rs-15-030",
+      "source_id": "0470",
+      "lat": 37.79228,
+      "lon": 139.07921
+    },
+    {
+      "station_id": "jp-rs-15-031",
+      "source_id": "0471",
+      "lat": 37.66353,
+      "lon": 138.82442
+    },
+    {
+      "station_id": "jp-rs-15-033",
+      "source_id": "0473",
+      "lat": 37.24199,
+      "lon": 138.3766
+    },
+    {
+      "station_id": "jp-rs-15-034",
+      "source_id": "0474",
+      "lat": 37.16305,
+      "lon": 138.08634
+    },
+    {
+      "station_id": "jp-rs-15-035",
+      "source_id": "0475",
+      "lat": 37.00348,
+      "lon": 138.81871
+    },
+    {
+      "station_id": "jp-rs-15-037",
+      "source_id": "0477",
+      "lat": 36.90013,
+      "lon": 138.77729
+    },
+    {
+      "station_id": "jp-rs-15-038",
+      "source_id": "0478",
+      "lat": 37.64955,
+      "lon": 138.93375
+    },
+    {
+      "station_id": "jp-rs-15-039",
+      "source_id": "0479",
+      "lat": 37.64679,
+      "lon": 139.02665
+    },
+    {
+      "station_id": "jp-rs-15-040",
+      "source_id": "0480",
+      "lat": 37.69854,
+      "lon": 139.05878
+    },
+    {
+      "station_id": "jp-rs-15-041",
+      "source_id": "0481",
+      "lat": 37.45561,
+      "lon": 138.8053
+    },
+    {
+      "station_id": "jp-rs-15-042",
+      "source_id": "0482",
+      "lat": 37.83696,
+      "lon": 139.16485
+    },
+    {
+      "station_id": "jp-rs-16-001",
+      "source_id": "0483",
+      "lat": 36.48832,
+      "lon": 137.23814
+    },
+    {
+      "station_id": "jp-rs-16-002",
+      "source_id": "0484",
+      "lat": 36.64135,
+      "lon": 136.96002
+    },
+    {
+      "station_id": "jp-rs-16-003",
+      "source_id": "0485",
+      "lat": 36.37764,
+      "lon": 136.87117
+    },
+    {
+      "station_id": "jp-rs-16-004",
+      "source_id": "0486",
+      "lat": 36.52388,
+      "lon": 137.02708
+    },
+    {
+      "station_id": "jp-rs-16-005",
+      "source_id": "0487",
+      "lat": 36.56146,
+      "lon": 136.97794
+    },
+    {
+      "station_id": "jp-rs-16-006",
+      "source_id": "0488",
+      "lat": 36.56616,
+      "lon": 136.86194
+    },
+    {
+      "station_id": "jp-rs-16-007",
+      "source_id": "0489",
+      "lat": 36.44562,
+      "lon": 136.97355
+    },
+    {
+      "station_id": "jp-rs-16-008",
+      "source_id": "0490",
+      "lat": 36.57435,
+      "lon": 136.97977
+    },
+    {
+      "station_id": "jp-rs-16-009",
+      "source_id": "0491",
+      "lat": 36.86093,
+      "lon": 137.54164
+    },
+    {
+      "station_id": "jp-rs-16-011",
+      "source_id": "0493",
+      "lat": 36.77442,
+      "lon": 137.34521
+    },
+    {
+      "station_id": "jp-rs-16-012",
+      "source_id": "0494",
+      "lat": 36.8645,
+      "lon": 136.98692
+    },
+    {
+      "station_id": "jp-rs-16-014",
+      "source_id": "0496",
+      "lat": 36.68944,
+      "lon": 136.87622
+    },
+    {
+      "station_id": "jp-rs-16-015",
+      "source_id": "0497",
+      "lat": 36.81466,
+      "lon": 137.04173
+    },
+    {
+      "station_id": "jp-rs-16-016",
+      "source_id": "0498",
+      "lat": 36.87772,
+      "lon": 137.42759
+    },
+    {
+      "station_id": "jp-rs-17-001",
+      "source_id": "0499",
+      "lat": 37.42417,
+      "lon": 136.9976
+    },
+    {
+      "station_id": "jp-rs-17-002",
+      "source_id": "0500",
+      "lat": 36.78592,
+      "lon": 136.72357
+    },
+    {
+      "station_id": "jp-rs-17-003",
+      "source_id": "0501",
+      "lat": 37.02854,
+      "lon": 137.04681
+    },
+    {
+      "station_id": "jp-rs-17-004",
+      "source_id": "0502",
+      "lat": 37.33165,
+      "lon": 137.01121
+    },
+    {
+      "station_id": "jp-rs-17-005",
+      "source_id": "0503",
+      "lat": 36.43644,
+      "lon": 136.6302
+    },
+    {
+      "station_id": "jp-rs-17-007",
+      "source_id": "0505",
+      "lat": 37.24818,
+      "lon": 136.70953
+    },
+    {
+      "station_id": "jp-rs-17-008",
+      "source_id": "0506",
+      "lat": 37.14037,
+      "lon": 136.7249
+    },
+    {
+      "station_id": "jp-rs-17-009",
+      "source_id": "0507",
+      "lat": 37.38922,
+      "lon": 136.90639
+    },
+    {
+      "station_id": "jp-rs-17-010",
+      "source_id": "0508",
+      "lat": 37.00745,
+      "lon": 136.78
+    },
+    {
+      "station_id": "jp-rs-17-011",
+      "source_id": "0509",
+      "lat": 36.28815,
+      "lon": 136.64976
+    },
+    {
+      "station_id": "jp-rs-17-012",
+      "source_id": "0510",
+      "lat": 36.36023,
+      "lon": 136.60007
+    },
+    {
+      "station_id": "jp-rs-17-013",
+      "source_id": "0511",
+      "lat": 37.2954,
+      "lon": 136.95744
+    },
+    {
+      "station_id": "jp-rs-17-014",
+      "source_id": "0512",
+      "lat": 36.66324,
+      "lon": 136.76749
+    },
+    {
+      "station_id": "jp-rs-17-015",
+      "source_id": "0513",
+      "lat": 36.23808,
+      "lon": 136.36766
+    },
+    {
+      "station_id": "jp-rs-17-016",
+      "source_id": "0514",
+      "lat": 37.1373,
+      "lon": 136.99828
+    },
+    {
+      "station_id": "jp-rs-17-017",
+      "source_id": "0515",
+      "lat": 37.48642,
+      "lon": 137.1133
+    },
+    {
+      "station_id": "jp-rs-17-018",
+      "source_id": "0516",
+      "lat": 36.65908,
+      "lon": 136.64912
+    },
+    {
+      "station_id": "jp-rs-17-019",
+      "source_id": "0517",
+      "lat": 37.04875,
+      "lon": 136.96874
+    },
+    {
+      "station_id": "jp-rs-17-020",
+      "source_id": "0518",
+      "lat": 36.36997,
+      "lon": 136.46276
+    },
+    {
+      "station_id": "jp-rs-17-021",
+      "source_id": "0519",
+      "lat": 37.52597,
+      "lon": 137.32463
+    },
+    {
+      "station_id": "jp-rs-17-022",
+      "source_id": "0520",
+      "lat": 37.44147,
+      "lon": 137.26984
+    },
+    {
+      "station_id": "jp-rs-17-023",
+      "source_id": "0521",
+      "lat": 36.97006,
+      "lon": 136.90452
+    },
+    {
+      "station_id": "jp-rs-17-024",
+      "source_id": "0522",
+      "lat": 37.22824,
+      "lon": 136.90463
+    },
+    {
+      "station_id": "jp-rs-17-025",
+      "source_id": "0523",
+      "lat": 36.88607,
+      "lon": 136.76867
+    },
+    {
+      "station_id": "jp-rs-17-026",
+      "source_id": "0524",
+      "lat": 36.50123,
+      "lon": 136.54665
+    },
+    {
+      "station_id": "jp-rs-18-001",
+      "source_id": "0525",
+      "lat": 35.7968,
+      "lon": 136.09208
+    },
+    {
+      "station_id": "jp-rs-18-002",
+      "source_id": "0526",
+      "lat": 35.90466,
+      "lon": 136.66233
+    },
+    {
+      "station_id": "jp-rs-18-004",
+      "source_id": "0528",
+      "lat": 35.39467,
+      "lon": 135.58435
+    },
+    {
+      "station_id": "jp-rs-18-005",
+      "source_id": "0529",
+      "lat": 36.19019,
+      "lon": 136.13882
+    },
+    {
+      "station_id": "jp-rs-18-006",
+      "source_id": "0530",
+      "lat": 35.44075,
+      "lon": 135.90634
+    },
+    {
+      "station_id": "jp-rs-18-007",
+      "source_id": "0531",
+      "lat": 36.17096,
+      "lon": 136.22097
+    },
+    {
+      "station_id": "jp-rs-18-008",
+      "source_id": "0532",
+      "lat": 35.48875,
+      "lon": 135.59581
+    },
+    {
+      "station_id": "jp-rs-18-009",
+      "source_id": "0533",
+      "lat": 35.49231,
+      "lon": 135.76264
+    },
+    {
+      "station_id": "jp-rs-18-010",
+      "source_id": "0534",
+      "lat": 35.48103,
+      "lon": 135.63057
+    },
+    {
+      "station_id": "jp-rs-18-011",
+      "source_id": "0535",
+      "lat": 35.94873,
+      "lon": 136.18073
+    },
+    {
+      "station_id": "jp-rs-18-012",
+      "source_id": "0536",
+      "lat": 35.91951,
+      "lon": 135.99699
+    },
+    {
+      "station_id": "jp-rs-18-013",
+      "source_id": "0537",
+      "lat": 35.55967,
+      "lon": 135.89363
+    },
+    {
+      "station_id": "jp-rs-18-014",
+      "source_id": "0538",
+      "lat": 36.02033,
+      "lon": 136.2946
+    },
+    {
+      "station_id": "jp-rs-18-015",
+      "source_id": "0539",
+      "lat": 36.08009,
+      "lon": 136.39871
+    },
+    {
+      "station_id": "jp-rs-18-016",
+      "source_id": "0540",
+      "lat": 36.07107,
+      "lon": 136.47908
+    },
+    {
+      "station_id": "jp-rs-18-017",
+      "source_id": "0541",
+      "lat": 35.97175,
+      "lon": 136.55269
+    },
+    {
+      "station_id": "jp-rs-18-018",
+      "source_id": "0542",
+      "lat": 35.83158,
+      "lon": 136.20138
+    },
+    {
+      "station_id": "jp-rs-18-019",
+      "source_id": "0543",
+      "lat": 35.89526,
+      "lon": 136.19793
+    },
+    {
+      "station_id": "jp-rs-18-020",
+      "source_id": "0544",
+      "lat": 36.2887,
+      "lon": 136.25158
+    },
+    {
+      "station_id": "jp-rs-18-021",
+      "source_id": "0545",
+      "lat": 35.60433,
+      "lon": 135.93606
+    },
+    {
+      "station_id": "jp-rs-19-001",
+      "source_id": "0546",
+      "lat": 35.24182,
+      "lon": 138.48508
+    },
+    {
+      "station_id": "jp-rs-19-002",
+      "source_id": "0547",
+      "lat": 35.63586,
+      "lon": 138.79276
+    },
+    {
+      "station_id": "jp-rs-19-003",
+      "source_id": "0548",
+      "lat": 35.4782,
+      "lon": 138.69221
+    },
+    {
+      "station_id": "jp-rs-19-004",
+      "source_id": "0549",
+      "lat": 35.85934,
+      "lon": 138.75627
+    },
+    {
+      "station_id": "jp-rs-19-005",
+      "source_id": "0550",
+      "lat": 35.46929,
+      "lon": 138.51345
+    },
+    {
+      "station_id": "jp-rs-19-006",
+      "source_id": "0551",
+      "lat": 35.58495,
+      "lon": 138.54558
+    },
+    {
+      "station_id": "jp-rs-19-007",
+      "source_id": "0552",
+      "lat": 35.74817,
+      "lon": 138.43881
+    },
+    {
+      "station_id": "jp-rs-19-008",
+      "source_id": "0553",
+      "lat": 35.50333,
+      "lon": 138.98978
+    },
+    {
+      "station_id": "jp-rs-19-009",
+      "source_id": "0554",
+      "lat": 35.50466,
+      "lon": 138.73445
+    },
+    {
+      "station_id": "jp-rs-19-010",
+      "source_id": "0555",
+      "lat": 35.75446,
+      "lon": 138.71842
+    },
+    {
+      "station_id": "jp-rs-19-011",
+      "source_id": "0556",
+      "lat": 35.81045,
+      "lon": 138.33129
+    },
+    {
+      "station_id": "jp-rs-19-012",
+      "source_id": "0557",
+      "lat": 35.45876,
+      "lon": 138.80277
+    },
+    {
+      "station_id": "jp-rs-19-013",
+      "source_id": "0558",
+      "lat": 35.86545,
+      "lon": 138.42832
+    },
+    {
+      "station_id": "jp-rs-19-014",
+      "source_id": "0559",
+      "lat": 35.63781,
+      "lon": 138.47098
+    },
+    {
+      "station_id": "jp-rs-19-015",
+      "source_id": "0560",
+      "lat": 35.87879,
+      "lon": 138.31705
+    },
+    {
+      "station_id": "jp-rs-19-016",
+      "source_id": "0561",
+      "lat": 35.4193,
+      "lon": 138.43707
+    },
+    {
+      "station_id": "jp-rs-19-017",
+      "source_id": "0562",
+      "lat": 35.78964,
+      "lon": 138.92427
+    },
+    {
+      "station_id": "jp-rs-19-018",
+      "source_id": "0563",
+      "lat": 35.5572,
+      "lon": 138.4718
+    },
+    {
+      "station_id": "jp-rs-19-019",
+      "source_id": "0564",
+      "lat": 35.75348,
+      "lon": 138.94998
+    },
+    {
+      "station_id": "jp-rs-19-020",
+      "source_id": "0565",
+      "lat": 35.5829,
+      "lon": 138.93108
+    },
+    {
+      "station_id": "jp-rs-19-021",
+      "source_id": "0566",
+      "lat": 35.30565,
+      "lon": 138.44686
+    },
+    {
+      "station_id": "jp-rs-20-001",
+      "source_id": "0568",
+      "lat": 36.58481,
+      "lon": 138.05258
+    },
+    {
+      "station_id": "jp-rs-20-003",
+      "source_id": "0570",
+      "lat": 36.98857,
+      "lon": 138.58209
+    },
+    {
+      "station_id": "jp-rs-20-004",
+      "source_id": "0571",
+      "lat": 36.10616,
+      "lon": 137.98796
+    },
+    {
+      "station_id": "jp-rs-20-005",
+      "source_id": "0572",
+      "lat": 36.39699,
+      "lon": 137.88488
+    },
+    {
+      "station_id": "jp-rs-20-006",
+      "source_id": "0573",
+      "lat": 36.60392,
+      "lon": 138.01618
+    },
+    {
+      "station_id": "jp-rs-20-007",
+      "source_id": "0574",
+      "lat": 36.33475,
+      "lon": 138.35971
+    },
+    {
+      "station_id": "jp-rs-20-008",
+      "source_id": "0575",
+      "lat": 36.65369,
+      "lon": 137.84727
+    },
+    {
+      "station_id": "jp-rs-20-009",
+      "source_id": "0576",
+      "lat": 36.80074,
+      "lon": 138.32255
+    },
+    {
+      "station_id": "jp-rs-20-010",
+      "source_id": "0577",
+      "lat": 36.27314,
+      "lon": 138.25769
+    },
+    {
+      "station_id": "jp-rs-20-011",
+      "source_id": "0578",
+      "lat": 36.25769,
+      "lon": 138.40417
+    },
+    {
+      "station_id": "jp-rs-20-012",
+      "source_id": "0579",
+      "lat": 36.29331,
+      "lon": 137.87772
+    },
+    {
+      "station_id": "jp-rs-20-013",
+      "source_id": "0580",
+      "lat": 36.39609,
+      "lon": 137.86775
+    },
+    {
+      "station_id": "jp-rs-20-014",
+      "source_id": "0581",
+      "lat": 36.1532,
+      "lon": 137.75171
+    },
+    {
+      "station_id": "jp-rs-20-015",
+      "source_id": "0582",
+      "lat": 36.74126,
+      "lon": 138.40502
+    },
+    {
+      "station_id": "jp-rs-20-016",
+      "source_id": "0583",
+      "lat": 36.40701,
+      "lon": 138.20518
+    },
+    {
+      "station_id": "jp-rs-20-017",
+      "source_id": "0584",
+      "lat": 35.86352,
+      "lon": 138.2767
+    },
+    {
+      "station_id": "jp-rs-20-018",
+      "source_id": "0585",
+      "lat": 36.81798,
+      "lon": 138.19007
+    },
+    {
+      "station_id": "jp-rs-20-019",
+      "source_id": "0586",
+      "lat": 36.84551,
+      "lon": 137.90033
+    },
+    {
+      "station_id": "jp-rs-20-020",
+      "source_id": "0587",
+      "lat": 36.42591,
+      "lon": 138.01184
+    },
+    {
+      "station_id": "jp-rs-20-021",
+      "source_id": "0588",
+      "lat": 36.60537,
+      "lon": 137.89553
+    },
+    {
+      "station_id": "jp-rs-20-022",
+      "source_id": "0589",
+      "lat": 36.68925,
+      "lon": 138.29479
+    },
+    {
+      "station_id": "jp-rs-20-023",
+      "source_id": "0590",
+      "lat": 36.35555,
+      "lon": 138.37471
+    },
+    {
+      "station_id": "jp-rs-20-024",
+      "source_id": "0591",
+      "lat": 36.88173,
+      "lon": 138.38805
+    },
+    {
+      "station_id": "jp-rs-20-025",
+      "source_id": "0592",
+      "lat": 36.37262,
+      "lon": 138.14036
+    },
+    {
+      "station_id": "jp-rs-20-026",
+      "source_id": "0593",
+      "lat": 36.61315,
+      "lon": 137.99061
+    },
+    {
+      "station_id": "jp-rs-20-027",
+      "source_id": "0594",
+      "lat": 36.23071,
+      "lon": 138.14032
+    },
+    {
+      "station_id": "jp-rs-20-028",
+      "source_id": "0595",
+      "lat": 36.14863,
+      "lon": 137.90299
+    },
+    {
+      "station_id": "jp-rs-20-029",
+      "source_id": "0596",
+      "lat": 36.85224,
+      "lon": 138.38847
+    },
+    {
+      "station_id": "jp-rs-20-030",
+      "source_id": "0597",
+      "lat": 36.23664,
+      "lon": 138.44016
+    },
+    {
+      "station_id": "jp-rs-20-031",
+      "source_id": "0598",
+      "lat": 36.27592,
+      "lon": 138.32943
+    },
+    {
+      "station_id": "jp-rs-20-032",
+      "source_id": "0599",
+      "lat": 36.42433,
+      "lon": 137.93241
+    },
+    {
+      "station_id": "jp-rs-20-033",
+      "source_id": "0600",
+      "lat": 36.95989,
+      "lon": 138.44788
+    },
+    {
+      "station_id": "jp-rs-20-034",
+      "source_id": "0601",
+      "lat": 36.05143,
+      "lon": 138.25774
+    },
+    {
+      "station_id": "jp-rs-20-035",
+      "source_id": "0602",
+      "lat": 36.2057,
+      "lon": 138.21376
+    },
+    {
+      "station_id": "jp-rs-20-036",
+      "source_id": "0603",
+      "lat": 35.86668,
+      "lon": 137.73981
+    },
+    {
+      "station_id": "jp-rs-20-037",
+      "source_id": "0604",
+      "lat": 35.68182,
+      "lon": 137.65302
+    },
+    {
+      "station_id": "jp-rs-20-038",
+      "source_id": "0605",
+      "lat": 35.96745,
+      "lon": 137.8149
+    },
+    {
+      "station_id": "jp-rs-20-039",
+      "source_id": "0606",
+      "lat": 35.32423,
+      "lon": 137.6319
+    },
+    {
+      "station_id": "jp-rs-20-040",
+      "source_id": "0607",
+      "lat": 35.41738,
+      "lon": 137.79451
+    },
+    {
+      "station_id": "jp-rs-20-041",
+      "source_id": "0608",
+      "lat": 35.80972,
+      "lon": 138.0836
+    },
+    {
+      "station_id": "jp-rs-20-042",
+      "source_id": "0609",
+      "lat": 35.98627,
+      "lon": 137.84225
+    },
+    {
+      "station_id": "jp-rs-20-043",
+      "source_id": "0610",
+      "lat": 35.82241,
+      "lon": 137.64812
+    },
+    {
+      "station_id": "jp-rs-20-044",
+      "source_id": "0611",
+      "lat": 35.25744,
+      "lon": 137.74525
+    },
+    {
+      "station_id": "jp-rs-20-045",
+      "source_id": "0612",
+      "lat": 35.6617,
+      "lon": 137.91027
+    },
+    {
+      "station_id": "jp-rs-20-046",
+      "source_id": "0613",
+      "lat": 35.32135,
+      "lon": 137.93093
+    },
+    {
+      "station_id": "jp-rs-20-047",
+      "source_id": "0614",
+      "lat": 35.8173,
+      "lon": 137.68257
+    },
+    {
+      "station_id": "jp-rs-20-048",
+      "source_id": "0615",
+      "lat": 35.93072,
+      "lon": 137.78613
+    },
+    {
+      "station_id": "jp-rs-20-049",
+      "source_id": "0616",
+      "lat": 35.69046,
+      "lon": 137.94008
+    },
+    {
+      "station_id": "jp-rs-20-050",
+      "source_id": "0617",
+      "lat": 35.54444,
+      "lon": 137.89108
+    },
+    {
+      "station_id": "jp-rs-20-051",
+      "source_id": "0618",
+      "lat": 35.8874,
+      "lon": 137.94389
+    },
+    {
+      "station_id": "jp-rs-20-052",
+      "source_id": "0619",
+      "lat": 35.27374,
+      "lon": 137.70964
+    },
+    {
+      "station_id": "jp-rs-20-053",
+      "source_id": "0620",
+      "lat": 35.56504,
+      "lon": 138.03736
+    },
+    {
+      "station_id": "jp-rs-20-054",
+      "source_id": "0621",
+      "lat": 36.12867,
+      "lon": 138.46519
+    },
+    {
+      "station_id": "jp-rs-21-001",
+      "source_id": "0622",
+      "lat": 35.6086,
+      "lon": 136.94307
+    },
+    {
+      "station_id": "jp-rs-21-002",
+      "source_id": "0623",
+      "lat": 35.94071,
+      "lon": 137.08245
+    },
+    {
+      "station_id": "jp-rs-21-003",
+      "source_id": "0624",
+      "lat": 35.84499,
+      "lon": 137.02853
+    },
+    {
+      "station_id": "jp-rs-21-004",
+      "source_id": "0625",
+      "lat": 35.6433,
+      "lon": 137.44125
+    },
+    {
+      "station_id": "jp-rs-21-005",
+      "source_id": "0626",
+      "lat": 35.60373,
+      "lon": 137.17358
+    },
+    {
+      "station_id": "jp-rs-21-007",
+      "source_id": "0628",
+      "lat": 35.92309,
+      "lon": 136.83191
+    },
+    {
+      "station_id": "jp-rs-21-008",
+      "source_id": "0629",
+      "lat": 36.24905,
+      "lon": 137.49991
+    },
+    {
+      "station_id": "jp-rs-21-009",
+      "source_id": "0630",
+      "lat": 35.58608,
+      "lon": 137.55043
+    },
+    {
+      "station_id": "jp-rs-21-010",
+      "source_id": "0631",
+      "lat": 35.53491,
+      "lon": 137.11422
+    },
+    {
+      "station_id": "jp-rs-21-011",
+      "source_id": "0632",
+      "lat": 35.57715,
+      "lon": 136.46318
+    },
+    {
+      "station_id": "jp-rs-21-012",
+      "source_id": "0633",
+      "lat": 36.27903,
+      "lon": 136.90195
+    },
+    {
+      "station_id": "jp-rs-21-013",
+      "source_id": "0634",
+      "lat": 35.55206,
+      "lon": 136.99739
+    },
+    {
+      "station_id": "jp-rs-21-014",
+      "source_id": "0635",
+      "lat": 36.22023,
+      "lon": 137.19289
+    },
+    {
+      "station_id": "jp-rs-21-016",
+      "source_id": "0637",
+      "lat": 35.32342,
+      "lon": 137.4719
+    },
+    {
+      "station_id": "jp-rs-21-020",
+      "source_id": "0641",
+      "lat": 35.33616,
+      "lon": 137.22327
+    },
+    {
+      "station_id": "jp-rs-21-021",
+      "source_id": "0642",
+      "lat": 35.47271,
+      "lon": 136.67615
+    },
+    {
+      "station_id": "jp-rs-21-022",
+      "source_id": "0643",
+      "lat": 36.13392,
+      "lon": 137.16683
+    },
+    {
+      "station_id": "jp-rs-21-023",
+      "source_id": "0644",
+      "lat": 35.57108,
+      "lon": 137.53467
+    },
+    {
+      "station_id": "jp-rs-21-024",
+      "source_id": "0645",
+      "lat": 35.27513,
+      "lon": 136.67134
+    },
+    {
+      "station_id": "jp-rs-21-026",
+      "source_id": "0647",
+      "lat": 36.00672,
+      "lon": 137.2917
+    },
+    {
+      "station_id": "jp-rs-21-028",
+      "source_id": "0649",
+      "lat": 35.40574,
+      "lon": 137.35862
+    },
+    {
+      "station_id": "jp-rs-21-029",
+      "source_id": "0650",
+      "lat": 35.50017,
+      "lon": 136.66758
+    },
+    {
+      "station_id": "jp-rs-21-031",
+      "source_id": "0652",
+      "lat": 35.98799,
+      "lon": 136.89068
+    },
+    {
+      "station_id": "jp-rs-21-032",
+      "source_id": "0653",
+      "lat": 36.02141,
+      "lon": 136.96596
+    },
+    {
+      "station_id": "jp-rs-21-033",
+      "source_id": "0654",
+      "lat": 35.51514,
+      "lon": 136.85418
+    },
+    {
+      "station_id": "jp-rs-21-034",
+      "source_id": "0655",
+      "lat": 35.81605,
+      "lon": 136.90203
+    },
+    {
+      "station_id": "jp-rs-21-035",
+      "source_id": "0656",
+      "lat": 35.47366,
+      "lon": 137.02986
+    },
+    {
+      "station_id": "jp-rs-21-036",
+      "source_id": "0657",
+      "lat": 35.6679,
+      "lon": 137.35238
+    },
+    {
+      "station_id": "jp-rs-21-037",
+      "source_id": "0658",
+      "lat": 35.74254,
+      "lon": 137.06777
+    },
+    {
+      "station_id": "jp-rs-21-038",
+      "source_id": "0659",
+      "lat": 35.66016,
+      "lon": 136.58905
+    },
+    {
+      "station_id": "jp-rs-21-039",
+      "source_id": "0660",
+      "lat": 35.3942,
+      "lon": 137.18797
+    },
+    {
+      "station_id": "jp-rs-21-040",
+      "source_id": "0661",
+      "lat": 35.70866,
+      "lon": 137.37498
+    },
+    {
+      "station_id": "jp-rs-21-042",
+      "source_id": "0663",
+      "lat": 35.32836,
+      "lon": 137.3063
+    },
+    {
+      "station_id": "jp-rs-21-043",
+      "source_id": "0664",
+      "lat": 35.21523,
+      "lon": 136.60101
+    },
+    {
+      "station_id": "jp-rs-21-044",
+      "source_id": "0665",
+      "lat": 35.36983,
+      "lon": 136.73146
+    },
+    {
+      "station_id": "jp-rs-21-045",
+      "source_id": "0666",
+      "lat": 35.60239,
+      "lon": 137.50192
+    },
+    {
+      "station_id": "jp-rs-21-046",
+      "source_id": "0667",
+      "lat": 36.32881,
+      "lon": 137.30712
+    },
+    {
+      "station_id": "jp-rs-21-048",
+      "source_id": "0669",
+      "lat": 35.55444,
+      "lon": 136.91401
+    },
+    {
+      "station_id": "jp-rs-21-049",
+      "source_id": "0670",
+      "lat": 36.17401,
+      "lon": 136.90159
+    },
+    {
+      "station_id": "jp-rs-21-050",
+      "source_id": "0671",
+      "lat": 35.47421,
+      "lon": 136.98024
+    },
+    {
+      "station_id": "jp-rs-21-051",
+      "source_id": "0672",
+      "lat": 35.43017,
+      "lon": 137.10128
+    },
+    {
+      "station_id": "jp-rs-21-052",
+      "source_id": "0673",
+      "lat": 35.41967,
+      "lon": 136.55853
+    },
+    {
+      "station_id": "jp-rs-21-053",
+      "source_id": "0674",
+      "lat": 35.59813,
+      "lon": 137.2234
+    },
+    {
+      "station_id": "jp-rs-21-054",
+      "source_id": "0675",
+      "lat": 35.88161,
+      "lon": 136.85462
+    },
+    {
+      "station_id": "jp-rs-21-055",
+      "source_id": "0676",
+      "lat": 35.43187,
+      "lon": 136.62925
+    },
+    {
+      "station_id": "jp-rs-22-001",
+      "source_id": "0677",
+      "lat": 35.13331,
+      "lon": 138.64726
+    },
+    {
+      "station_id": "jp-rs-22-002",
+      "source_id": "0678",
+      "lat": 34.96219,
+      "lon": 137.73313
+    },
+    {
+      "station_id": "jp-rs-22-003",
+      "source_id": "0679",
+      "lat": 34.7574,
+      "lon": 138.82569
+    },
+    {
+      "station_id": "jp-rs-22-004",
+      "source_id": "0680",
+      "lat": 34.92641,
+      "lon": 138.30135
+    },
+    {
+      "station_id": "jp-rs-22-005",
+      "source_id": "0681",
+      "lat": 34.90517,
+      "lon": 137.87148
+    },
+    {
+      "station_id": "jp-rs-22-006",
+      "source_id": "0682",
+      "lat": 35.06968,
+      "lon": 138.10758
+    },
+    {
+      "station_id": "jp-rs-22-007",
+      "source_id": "0683",
+      "lat": 34.85589,
+      "lon": 138.92235
+    },
+    {
+      "station_id": "jp-rs-22-008",
+      "source_id": "0684",
+      "lat": 35.10775,
+      "lon": 138.13668
+    },
+    {
+      "station_id": "jp-rs-22-009",
+      "source_id": "0685",
+      "lat": 35.41382,
+      "lon": 138.5913
+    },
+    {
+      "station_id": "jp-rs-22-010",
+      "source_id": "0686",
+      "lat": 34.95965,
+      "lon": 138.09023
+    },
+    {
+      "station_id": "jp-rs-22-011",
+      "source_id": "0687",
+      "lat": 35.16181,
+      "lon": 138.61822
+    },
+    {
+      "station_id": "jp-rs-22-012",
+      "source_id": "0688",
+      "lat": 34.95092,
+      "lon": 138.25158
+    },
+    {
+      "station_id": "jp-rs-22-013",
+      "source_id": "0689",
+      "lat": 34.9119,
+      "lon": 137.81489
+    },
+    {
+      "station_id": "jp-rs-22-014",
+      "source_id": "0690",
+      "lat": 34.98471,
+      "lon": 139.09433
+    },
+    {
+      "station_id": "jp-rs-22-015",
+      "source_id": "0691",
+      "lat": 34.67476,
+      "lon": 138.95101
+    },
+    {
+      "station_id": "jp-rs-22-016",
+      "source_id": "0692",
+      "lat": 34.79414,
+      "lon": 138.07619
+    },
+    {
+      "station_id": "jp-rs-22-017",
+      "source_id": "0693",
+      "lat": 35.34499,
+      "lon": 138.95011
+    },
+    {
+      "station_id": "jp-rs-22-018",
+      "source_id": "0694",
+      "lat": 34.67731,
+      "lon": 137.49831
+    },
+    {
+      "station_id": "jp-rs-22-019",
+      "source_id": "0695",
+      "lat": 35.0122,
+      "lon": 138.9414
+    },
+    {
+      "station_id": "jp-rs-22-020",
+      "source_id": "0696",
+      "lat": 34.64998,
+      "lon": 138.86651
+    },
+    {
+      "station_id": "jp-rs-22-021",
+      "source_id": "0697",
+      "lat": 35.36277,
+      "lon": 138.85953
+    },
+    {
+      "station_id": "jp-rs-22-022",
+      "source_id": "0698",
+      "lat": 34.64011,
+      "lon": 138.11116
+    },
+    {
+      "station_id": "jp-rs-22-023",
+      "source_id": "0699",
+      "lat": 34.97131,
+      "lon": 138.78696
+    },
+    {
+      "station_id": "jp-rs-22-024",
+      "source_id": "0700",
+      "lat": 35.0759,
+      "lon": 138.92598
+    },
+    {
+      "station_id": "jp-rs-22-025",
+      "source_id": "0701",
+      "lat": 34.92302,
+      "lon": 138.93145
+    },
+    {
+      "station_id": "jp-rs-22-026",
+      "source_id": "0702",
+      "lat": 34.77714,
+      "lon": 138.2127
+    },
+    {
+      "station_id": "jp-rs-22-027",
+      "source_id": "0703",
+      "lat": 34.92818,
+      "lon": 138.20437
+    },
+    {
+      "station_id": "jp-rs-23-001",
+      "source_id": "0704",
+      "lat": 35.17911,
+      "lon": 137.68273
+    },
+    {
+      "station_id": "jp-rs-23-002",
+      "source_id": "0705",
+      "lat": 34.90261,
+      "lon": 137.61354
+    },
+    {
+      "station_id": "jp-rs-23-003",
+      "source_id": "0706",
+      "lat": 34.66137,
+      "lon": 137.2718
+    },
+    {
+      "station_id": "jp-rs-23-004",
+      "source_id": "0707",
+      "lat": 34.58347,
+      "lon": 137.02037
+    },
+    {
+      "station_id": "jp-rs-23-005",
+      "source_id": "0708",
+      "lat": 35.20035,
+      "lon": 137.60481
+    },
+    {
+      "station_id": "jp-rs-23-006",
+      "source_id": "0709",
+      "lat": 35.21362,
+      "lon": 137.50223
+    },
+    {
+      "station_id": "jp-rs-23-007",
+      "source_id": "0710",
+      "lat": 35.17324,
+      "lon": 137.53432
+    },
+    {
+      "station_id": "jp-rs-23-009",
+      "source_id": "0712",
+      "lat": 34.96345,
+      "lon": 137.42056
+    },
+    {
+      "station_id": "jp-rs-23-010",
+      "source_id": "0713",
+      "lat": 35.14417,
+      "lon": 136.69547
+    },
+    {
+      "station_id": "jp-rs-23-011",
+      "source_id": "0714",
+      "lat": 34.60759,
+      "lon": 137.18961
+    },
+    {
+      "station_id": "jp-rs-23-012",
+      "source_id": "0715",
+      "lat": 34.84824,
+      "lon": 137.13847
+    },
+    {
+      "station_id": "jp-rs-23-013",
+      "source_id": "0716",
+      "lat": 34.87684,
+      "lon": 137.08268
+    },
+    {
+      "station_id": "jp-rs-23-014",
+      "source_id": "0717",
+      "lat": 35.24191,
+      "lon": 137.11432
+    },
+    {
+      "station_id": "jp-rs-23-015",
+      "source_id": "0718",
+      "lat": 34.91444,
+      "lon": 137.21712
+    },
+    {
+      "station_id": "jp-rs-23-016",
+      "source_id": "0719",
+      "lat": 34.91745,
+      "lon": 137.53352
+    },
+    {
+      "station_id": "jp-rs-23-017",
+      "source_id": "0720",
+      "lat": 34.69569,
+      "lon": 137.4164
+    },
+    {
+      "station_id": "jp-rs-23-018",
+      "source_id": "0721",
+      "lat": 35.06415,
+      "lon": 137.549
+    },
+    {
+      "station_id": "jp-rs-23-019",
+      "source_id": "0722",
+      "lat": 35.13801,
+      "lon": 137.04405
+    },
+    {
+      "station_id": "jp-rs-24-001",
+      "source_id": "0723",
+      "lat": 34.42739,
+      "lon": 136.33202
+    },
+    {
+      "station_id": "jp-rs-24-002",
+      "source_id": "0724",
+      "lat": 35.01369,
+      "lon": 136.50315
+    },
+    {
+      "station_id": "jp-rs-24-003",
+      "source_id": "0725",
+      "lat": 33.77015,
+      "lon": 136.02878
+    },
+    {
+      "station_id": "jp-rs-24-004",
+      "source_id": "0726",
+      "lat": 33.80446,
+      "lon": 136.04346
+    },
+    {
+      "station_id": "jp-rs-24-005",
+      "source_id": "0727",
+      "lat": 34.10236,
+      "lon": 136.2143
+    },
+    {
+      "station_id": "jp-rs-24-006",
+      "source_id": "0728",
+      "lat": 34.36756,
+      "lon": 136.41899
+    },
+    {
+      "station_id": "jp-rs-24-007",
+      "source_id": "0729",
+      "lat": 33.95988,
+      "lon": 136.10441
+    },
+    {
+      "station_id": "jp-rs-24-008",
+      "source_id": "0730",
+      "lat": 34.46094,
+      "lon": 136.39817
+    },
+    {
+      "station_id": "jp-rs-24-009",
+      "source_id": "0731",
+      "lat": 34.39395,
+      "lon": 136.40905
+    },
+    {
+      "station_id": "jp-rs-24-010",
+      "source_id": "0732",
+      "lat": 34.51159,
+      "lon": 136.30683
+    },
+    {
+      "station_id": "jp-rs-24-011",
+      "source_id": "0733",
+      "lat": 34.84942,
+      "lon": 136.39301
+    },
+    {
+      "station_id": "jp-rs-24-012",
+      "source_id": "0734",
+      "lat": 34.359,
+      "lon": 136.79889
+    },
+    {
+      "station_id": "jp-rs-24-013",
+      "source_id": "0735",
+      "lat": 34.21695,
+      "lon": 136.34667
+    },
+    {
+      "station_id": "jp-rs-24-014",
+      "source_id": "0736",
+      "lat": 34.84472,
+      "lon": 136.17105
+    },
+    {
+      "station_id": "jp-rs-24-015",
+      "source_id": "0737",
+      "lat": 34.83763,
+      "lon": 136.25354
+    },
+    {
+      "station_id": "jp-rs-24-016",
+      "source_id": "0738",
+      "lat": 34.79656,
+      "lon": 136.5178
+    },
+    {
+      "station_id": "jp-rs-24-017",
+      "source_id": "0739",
+      "lat": 33.87894,
+      "lon": 136.09225
+    },
+    {
+      "station_id": "jp-rs-24-018",
+      "source_id": "0740",
+      "lat": 33.87644,
+      "lon": 135.9156
+    },
+    {
+      "station_id": "jp-rs-25-001",
+      "source_id": "0741",
+      "lat": 34.92796,
+      "lon": 136.2959
+    },
+    {
+      "station_id": "jp-rs-25-002",
+      "source_id": "0742",
+      "lat": 35.35108,
+      "lon": 135.91558
+    },
+    {
+      "station_id": "jp-rs-25-004",
+      "source_id": "0744",
+      "lat": 35.10961,
+      "lon": 136.25871
+    },
+    {
+      "station_id": "jp-rs-25-005",
+      "source_id": "0745",
+      "lat": 35.12437,
+      "lon": 135.92813
+    },
+    {
+      "station_id": "jp-rs-25-006",
+      "source_id": "0746",
+      "lat": 35.34298,
+      "lon": 136.27741
+    },
+    {
+      "station_id": "jp-rs-25-007",
+      "source_id": "0747",
+      "lat": 34.96838,
+      "lon": 136.0392
+    },
+    {
+      "station_id": "jp-rs-25-008",
+      "source_id": "0748",
+      "lat": 35.44644,
+      "lon": 136.19035
+    },
+    {
+      "station_id": "jp-rs-25-009",
+      "source_id": "0749",
+      "lat": 35.07018,
+      "lon": 135.93885
+    },
+    {
+      "station_id": "jp-rs-25-010",
+      "source_id": "0750",
+      "lat": 35.0856,
+      "lon": 136.07903
+    },
+    {
+      "station_id": "jp-rs-25-011",
+      "source_id": "0751",
+      "lat": 35.03861,
+      "lon": 136.00153
+    },
+    {
+      "station_id": "jp-rs-25-012",
+      "source_id": "0752",
+      "lat": 35.48177,
+      "lon": 136.0828
+    },
+    {
+      "station_id": "jp-rs-25-013",
+      "source_id": "0753",
+      "lat": 35.32638,
+      "lon": 136.02956
+    },
+    {
+      "station_id": "jp-rs-25-014",
+      "source_id": "0754",
+      "lat": 35.39686,
+      "lon": 136.371
+    },
+    {
+      "station_id": "jp-rs-25-015",
+      "source_id": "0755",
+      "lat": 35.5208,
+      "lon": 136.16277
+    },
+    {
+      "station_id": "jp-rs-25-016",
+      "source_id": "0756",
+      "lat": 35.20177,
+      "lon": 136.27548
+    },
+    {
+      "station_id": "jp-rs-25-017",
+      "source_id": "0757",
+      "lat": 35.1598,
+      "lon": 135.90139
+    },
+    {
+      "station_id": "jp-rs-25-018",
+      "source_id": "0758",
+      "lat": 35.1054,
+      "lon": 136.37198
+    },
+    {
+      "station_id": "jp-rs-25-020",
+      "source_id": "0760",
+      "lat": 35.4298,
+      "lon": 136.30648
+    },
+    {
+      "station_id": "jp-rs-26-001",
+      "source_id": "0761",
+      "lat": 35.67467,
+      "lon": 135.29146
+    },
+    {
+      "station_id": "jp-rs-26-002",
+      "source_id": "0762",
+      "lat": 35.48154,
+      "lon": 135.09366
+    },
+    {
+      "station_id": "jp-rs-26-003",
+      "source_id": "0763",
+      "lat": 35.73897,
+      "lon": 135.10529
+    },
+    {
+      "station_id": "jp-rs-26-004",
+      "source_id": "0764",
+      "lat": 35.27025,
+      "lon": 135.39756
+    },
+    {
+      "station_id": "jp-rs-26-005",
+      "source_id": "0765",
+      "lat": 35.01513,
+      "lon": 135.5669
+    },
+    {
+      "station_id": "jp-rs-26-006",
+      "source_id": "0766",
+      "lat": 35.15471,
+      "lon": 135.42869
+    },
+    {
+      "station_id": "jp-rs-26-007",
+      "source_id": "0767",
+      "lat": 35.16732,
+      "lon": 135.3614
+    },
+    {
+      "station_id": "jp-rs-26-008",
+      "source_id": "0768",
+      "lat": 35.33838,
+      "lon": 134.92982
+    },
+    {
+      "station_id": "jp-rs-26-009",
+      "source_id": "0769",
+      "lat": 35.45018,
+      "lon": 135.31477
+    },
+    {
+      "station_id": "jp-rs-26-010",
+      "source_id": "0770",
+      "lat": 35.12422,
+      "lon": 135.48264
+    },
+    {
+      "station_id": "jp-rs-26-011",
+      "source_id": "0771",
+      "lat": 35.67457,
+      "lon": 135.0685
+    },
+    {
+      "station_id": "jp-rs-26-012",
+      "source_id": "0772",
+      "lat": 35.27705,
+      "lon": 135.58811
+    },
+    {
+      "station_id": "jp-rs-26-013",
+      "source_id": "0773",
+      "lat": 35.15592,
+      "lon": 135.63332
+    },
+    {
+      "station_id": "jp-rs-26-014",
+      "source_id": "0774",
+      "lat": 35.63045,
+      "lon": 134.93176
+    },
+    {
+      "station_id": "jp-rs-26-015",
+      "source_id": "0775",
+      "lat": 35.15278,
+      "lon": 135.51583
+    },
+    {
+      "station_id": "jp-rs-26-017",
+      "source_id": "0777",
+      "lat": 35.5382,
+      "lon": 135.19426
+    },
+    {
+      "station_id": "jp-rs-26-018",
+      "source_id": "0778",
+      "lat": 34.76515,
+      "lon": 136.02451
+    },
+    {
+      "station_id": "jp-rs-27-001",
+      "source_id": "0779",
+      "lat": 34.46416,
+      "lon": 135.62606
+    },
+    {
+      "station_id": "jp-rs-27-002",
+      "source_id": "0780",
+      "lat": 34.51657,
+      "lon": 135.65864
+    },
+    {
+      "station_id": "jp-rs-27-003",
+      "source_id": "0781",
+      "lat": 34.95665,
+      "lon": 135.40152
+    },
+    {
+      "station_id": "jp-rs-27-004",
+      "source_id": "0782",
+      "lat": 34.47823,
+      "lon": 135.61739
+    },
+    {
+      "station_id": "jp-rs-27-005",
+      "source_id": "0783",
+      "lat": 34.53311,
+      "lon": 135.58776
+    },
+    {
+      "station_id": "jp-rs-27-006",
+      "source_id": "0784",
+      "lat": 34.42327,
+      "lon": 135.483
+    },
+    {
+      "station_id": "jp-rs-27-007",
+      "source_id": "0785",
+      "lat": 34.31481,
+      "lon": 135.10054
+    },
+    {
+      "station_id": "jp-rs-27-008",
+      "source_id": "0786",
+      "lat": 34.42229,
+      "lon": 135.4261
+    },
+    {
+      "station_id": "jp-rs-27-009",
+      "source_id": "0787",
+      "lat": 34.32561,
+      "lon": 135.17416
+    },
+    {
+      "station_id": "jp-rs-27-010",
+      "source_id": "0788",
+      "lat": 34.43572,
+      "lon": 135.55109
+    },
+    {
+      "station_id": "jp-rs-28-001",
+      "source_id": "0789",
+      "lat": 35.20172,
+      "lon": 134.52226
+    },
+    {
+      "station_id": "jp-rs-28-002",
+      "source_id": "0790",
+      "lat": 35.24703,
+      "lon": 134.80394
+    },
+    {
+      "station_id": "jp-rs-28-003",
+      "source_id": "0791",
+      "lat": 35.10798,
+      "lon": 134.44175
+    },
+    {
+      "station_id": "jp-rs-28-004",
+      "source_id": "0792",
+      "lat": 35.49914,
+      "lon": 134.67484
+    },
+    {
+      "station_id": "jp-rs-28-005",
+      "source_id": "0793",
+      "lat": 35.46182,
+      "lon": 134.60292
+    },
+    {
+      "station_id": "jp-rs-28-006",
+      "source_id": "0794",
+      "lat": 35.38227,
+      "lon": 134.81591
+    },
+    {
+      "station_id": "jp-rs-28-007",
+      "source_id": "0795",
+      "lat": 35.3793,
+      "lon": 134.78392
+    },
+    {
+      "station_id": "jp-rs-28-008",
+      "source_id": "0796",
+      "lat": 35.14851,
+      "lon": 134.53995
+    },
+    {
+      "station_id": "jp-rs-28-009",
+      "source_id": "0797",
+      "lat": 34.92229,
+      "lon": 134.53717
+    },
+    {
+      "station_id": "jp-rs-28-010",
+      "source_id": "0798",
+      "lat": 35.18892,
+      "lon": 134.93013
+    },
+    {
+      "station_id": "jp-rs-28-011",
+      "source_id": "0799",
+      "lat": 35.24138,
+      "lon": 135.00951
+    },
+    {
+      "station_id": "jp-rs-28-012",
+      "source_id": "0800",
+      "lat": 35.41132,
+      "lon": 134.5999
+    },
+    {
+      "station_id": "jp-rs-28-013",
+      "source_id": "0801",
+      "lat": 34.60188,
+      "lon": 135.00857
+    },
+    {
+      "station_id": "jp-rs-28-014",
+      "source_id": "0802",
+      "lat": 34.78717,
+      "lon": 134.97734
+    },
+    {
+      "station_id": "jp-rs-28-015",
+      "source_id": "0803",
+      "lat": 34.24256,
+      "lon": 134.66023
+    },
+    {
+      "station_id": "jp-rs-28-016",
+      "source_id": "0804",
+      "lat": 35.0883,
+      "lon": 134.58805
+    },
+    {
+      "station_id": "jp-rs-28-017",
+      "source_id": "0805",
+      "lat": 35.21313,
+      "lon": 134.79433
+    },
+    {
+      "station_id": "jp-rs-28-018",
+      "source_id": "0806",
+      "lat": 35.04449,
+      "lon": 134.36947
+    },
+    {
+      "station_id": "jp-rs-28-019",
+      "source_id": "0807",
+      "lat": 35.55638,
+      "lon": 134.57049
+    },
+    {
+      "station_id": "jp-rs-28-020",
+      "source_id": "0808",
+      "lat": 34.89417,
+      "lon": 135.07568
+    },
+    {
+      "station_id": "jp-rs-28-021",
+      "source_id": "0809",
+      "lat": 34.91915,
+      "lon": 135.35196
+    },
+    {
+      "station_id": "jp-rs-28-022",
+      "source_id": "0810",
+      "lat": 34.53744,
+      "lon": 134.9924
+    },
+    {
+      "station_id": "jp-rs-28-023",
+      "source_id": "0811",
+      "lat": 35.00769,
+      "lon": 134.98717
+    },
+    {
+      "station_id": "jp-rs-28-024",
+      "source_id": "0812",
+      "lat": 34.80422,
+      "lon": 134.46109
+    },
+    {
+      "station_id": "jp-rs-28-025",
+      "source_id": "0813",
+      "lat": 34.81334,
+      "lon": 135.09712
+    },
+    {
+      "station_id": "jp-rs-28-027",
+      "source_id": "0815",
+      "lat": 35.31184,
+      "lon": 134.86995
+    },
+    {
+      "station_id": "jp-rs-28-028",
+      "source_id": "0816",
+      "lat": 35.39384,
+      "lon": 134.74288
+    },
+    {
+      "station_id": "jp-rs-28-029",
+      "source_id": "0817",
+      "lat": 34.77987,
+      "lon": 134.52341
+    },
+    {
+      "station_id": "jp-rs-28-030",
+      "source_id": "0818",
+      "lat": 35.64935,
+      "lon": 134.55995
+    },
+    {
+      "station_id": "jp-rs-28-031",
+      "source_id": "0819",
+      "lat": 34.25556,
+      "lon": 134.71921
+    },
+    {
+      "station_id": "jp-rs-28-032",
+      "source_id": "0820",
+      "lat": 35.0592,
+      "lon": 134.91838
+    },
+    {
+      "station_id": "jp-rs-28-033",
+      "source_id": "0821",
+      "lat": 34.84994,
+      "lon": 135.19105
+    },
+    {
+      "station_id": "jp-rs-28-034",
+      "source_id": "0822",
+      "lat": 35.61017,
+      "lon": 134.46973
+    },
+    {
+      "station_id": "jp-rs-28-035",
+      "source_id": "0823",
+      "lat": 35.091,
+      "lon": 134.77823
+    },
+    {
+      "station_id": "jp-rs-29-001",
+      "source_id": "0826",
+      "lat": 34.21434,
+      "lon": 135.73264
+    },
+    {
+      "station_id": "jp-rs-29-002",
+      "source_id": "0827",
+      "lat": 34.13932,
+      "lon": 136.00007
+    },
+    {
+      "station_id": "jp-rs-29-003",
+      "source_id": "0828",
+      "lat": 34.33712,
+      "lon": 135.955
+    },
+    {
+      "station_id": "jp-rs-29-004",
+      "source_id": "0829",
+      "lat": 34.30603,
+      "lon": 135.82323
+    },
+    {
+      "station_id": "jp-rs-29-005",
+      "source_id": "0830",
+      "lat": 34.52673,
+      "lon": 135.69302
+    },
+    {
+      "station_id": "jp-rs-29-007",
+      "source_id": "0832",
+      "lat": 33.98826,
+      "lon": 135.79404
+    },
+    {
+      "station_id": "jp-rs-29-008",
+      "source_id": "0833",
+      "lat": 34.57701,
+      "lon": 136.03474
+    },
+    {
+      "station_id": "jp-rs-29-009",
+      "source_id": "0834",
+      "lat": 34.61013,
+      "lon": 135.96311
+    },
+    {
+      "station_id": "jp-rs-29-010",
+      "source_id": "0835",
+      "lat": 34.62327,
+      "lon": 135.70633
+    },
+    {
+      "station_id": "jp-rs-29-011",
+      "source_id": "0836",
+      "lat": 34.41237,
+      "lon": 135.79734
+    },
+    {
+      "station_id": "jp-rs-29-012",
+      "source_id": "0837",
+      "lat": 34.51557,
+      "lon": 136.19991
+    },
+    {
+      "station_id": "jp-rs-29-013",
+      "source_id": "0838",
+      "lat": 34.49476,
+      "lon": 135.70416
+    },
+    {
+      "station_id": "jp-rs-29-014",
+      "source_id": "0839",
+      "lat": 34.57135,
+      "lon": 135.79751
+    },
+    {
+      "station_id": "jp-rs-29-017",
+      "source_id": "0842",
+      "lat": 34.66931,
+      "lon": 135.75433
+    },
+    {
+      "station_id": "jp-rs-30-001",
+      "source_id": "0844",
+      "lat": 34.08796,
+      "lon": 135.4434
+    },
+    {
+      "station_id": "jp-rs-30-002",
+      "source_id": "0845",
+      "lat": 33.9503,
+      "lon": 135.26329
+    },
+    {
+      "station_id": "jp-rs-30-003",
+      "source_id": "0846",
+      "lat": 33.7428,
+      "lon": 135.50206
+    },
+    {
+      "station_id": "jp-rs-30-004",
+      "source_id": "0847",
+      "lat": 33.96575,
+      "lon": 135.5646
+    },
+    {
+      "station_id": "jp-rs-30-005",
+      "source_id": "0848",
+      "lat": 33.52035,
+      "lon": 135.54551
+    },
+    {
+      "station_id": "jp-rs-30-006",
+      "source_id": "0849",
+      "lat": 33.57054,
+      "lon": 135.4312
+    },
+    {
+      "station_id": "jp-rs-30-007",
+      "source_id": "0850",
+      "lat": 33.81222,
+      "lon": 135.59499
+    },
+    {
+      "station_id": "jp-rs-30-008",
+      "source_id": "0851",
+      "lat": 34.01504,
+      "lon": 135.33446
+    },
+    {
+      "station_id": "jp-rs-30-009",
+      "source_id": "0852",
+      "lat": 33.79093,
+      "lon": 135.32755
+    },
+    {
+      "station_id": "jp-rs-30-010",
+      "source_id": "0853",
+      "lat": 33.80329,
+      "lon": 135.42711
+    },
+    {
+      "station_id": "jp-rs-30-011",
+      "source_id": "0854",
+      "lat": 33.79048,
+      "lon": 135.89658
+    },
+    {
+      "station_id": "jp-rs-30-012",
+      "source_id": "0855",
+      "lat": 34.2846,
+      "lon": 135.46479
+    },
+    {
+      "station_id": "jp-rs-30-013",
+      "source_id": "0856",
+      "lat": 33.86504,
+      "lon": 135.76198
+    },
+    {
+      "station_id": "jp-rs-30-014",
+      "source_id": "0857",
+      "lat": 33.93924,
+      "lon": 135.94636
+    },
+    {
+      "station_id": "jp-rs-30-015",
+      "source_id": "0858",
+      "lat": 33.8952,
+      "lon": 135.43957
+    },
+    {
+      "station_id": "jp-rs-30-016",
+      "source_id": "0859",
+      "lat": 34.05414,
+      "lon": 135.26273
+    },
+    {
+      "station_id": "jp-rs-30-017",
+      "source_id": "0860",
+      "lat": 34.3117,
+      "lon": 135.30706
+    },
+    {
+      "station_id": "jp-rs-30-018",
+      "source_id": "0861",
+      "lat": 34.09291,
+      "lon": 135.41279
+    },
+    {
+      "station_id": "jp-rs-30-019",
+      "source_id": "0862",
+      "lat": 33.54563,
+      "lon": 135.72046
+    },
+    {
+      "station_id": "jp-rs-30-020",
+      "source_id": "0863",
+      "lat": 33.97677,
+      "lon": 135.07253
+    },
+    {
+      "station_id": "jp-rs-30-021",
+      "source_id": "0864",
+      "lat": 33.60335,
+      "lon": 135.39189
+    },
+    {
+      "station_id": "jp-rs-30-022",
+      "source_id": "0865",
+      "lat": 33.64446,
+      "lon": 135.9364
+    },
+    {
+      "station_id": "jp-rs-30-023",
+      "source_id": "0866",
+      "lat": 33.60161,
+      "lon": 135.76586
+    },
+    {
+      "station_id": "jp-rs-30-024",
+      "source_id": "0867",
+      "lat": 34.0613,
+      "lon": 135.56438
+    },
+    {
+      "station_id": "jp-rs-30-025",
+      "source_id": "0868",
+      "lat": 33.48772,
+      "lon": 135.79433
+    },
+    {
+      "station_id": "jp-rs-30-026",
+      "source_id": "0869",
+      "lat": 34.29292,
+      "lon": 135.55573
+    },
+    {
+      "station_id": "jp-rs-30-027",
+      "source_id": "0870",
+      "lat": 33.53946,
+      "lon": 135.82644
+    },
+    {
+      "station_id": "jp-rs-30-028",
+      "source_id": "0871",
+      "lat": 33.69156,
+      "lon": 135.41422
+    },
+    {
+      "station_id": "jp-rs-30-029",
+      "source_id": "0872",
+      "lat": 33.50572,
+      "lon": 135.59972
+    },
+    {
+      "station_id": "jp-rs-30-030",
+      "source_id": "0873",
+      "lat": 34.29777,
+      "lon": 135.47405
+    },
+    {
+      "station_id": "jp-rs-30-031",
+      "source_id": "0874",
+      "lat": 33.59244,
+      "lon": 135.93374
+    },
+    {
+      "station_id": "jp-rs-30-032",
+      "source_id": "0875",
+      "lat": 34.28081,
+      "lon": 135.44198
+    },
+    {
+      "station_id": "jp-rs-30-033",
+      "source_id": "0876",
+      "lat": 34.31798,
+      "lon": 135.47688
+    },
+    {
+      "station_id": "jp-rs-30-034",
+      "source_id": "0877",
+      "lat": 34.287,
+      "lon": 135.3113
+    },
+    {
+      "station_id": "jp-rs-30-036",
+      "source_id": "0879",
+      "lat": 34.12821,
+      "lon": 135.17019
+    },
+    {
+      "station_id": "jp-rs-31-001",
+      "source_id": "0880",
+      "lat": 35.49904,
+      "lon": 133.76189
+    },
+    {
+      "station_id": "jp-rs-31-002",
+      "source_id": "0881",
+      "lat": 35.36689,
+      "lon": 133.85046
+    },
+    {
+      "station_id": "jp-rs-31-003",
+      "source_id": "0882",
+      "lat": 35.49781,
+      "lon": 133.82048
+    },
+    {
+      "station_id": "jp-rs-31-004",
+      "source_id": "0883",
+      "lat": 35.50679,
+      "lon": 133.66351
+    },
+    {
+      "station_id": "jp-rs-31-005",
+      "source_id": "0884",
+      "lat": 35.36635,
+      "lon": 134.33995
+    },
+    {
+      "station_id": "jp-rs-31-006",
+      "source_id": "0885",
+      "lat": 35.32928,
+      "lon": 133.75617
+    },
+    {
+      "station_id": "jp-rs-31-007",
+      "source_id": "0886",
+      "lat": 35.49474,
+      "lon": 133.89037
+    },
+    {
+      "station_id": "jp-rs-31-008",
+      "source_id": "0887",
+      "lat": 35.52545,
+      "lon": 134.11498
+    },
+    {
+      "station_id": "jp-rs-31-009",
+      "source_id": "0888",
+      "lat": 35.39358,
+      "lon": 134.20309
+    },
+    {
+      "station_id": "jp-rs-31-010",
+      "source_id": "0889",
+      "lat": 35.34401,
+      "lon": 134.40026
+    },
+    {
+      "station_id": "jp-rs-31-011",
+      "source_id": "0890",
+      "lat": 35.50432,
+      "lon": 133.50257
+    },
+    {
+      "station_id": "jp-rs-31-012",
+      "source_id": "0891",
+      "lat": 35.46487,
+      "lon": 133.8928
+    },
+    {
+      "station_id": "jp-rs-31-013",
+      "source_id": "0892",
+      "lat": 35.56752,
+      "lon": 134.32595
+    },
+    {
+      "station_id": "jp-rs-31-014",
+      "source_id": "0893",
+      "lat": 35.29568,
+      "lon": 133.47418
+    },
+    {
+      "station_id": "jp-rs-31-015",
+      "source_id": "0894",
+      "lat": 35.17056,
+      "lon": 133.3111
+    },
+    {
+      "station_id": "jp-rs-31-016",
+      "source_id": "0895",
+      "lat": 35.50173,
+      "lon": 133.65785
+    },
+    {
+      "station_id": "jp-rs-31-017",
+      "source_id": "0896",
+      "lat": 35.49746,
+      "lon": 134.05351
+    },
+    {
+      "station_id": "jp-rs-32-001",
+      "source_id": "0897",
+      "lat": 35.21072,
+      "lon": 132.81665
+    },
+    {
+      "station_id": "jp-rs-32-002",
+      "source_id": "0898",
+      "lat": 35.08955,
+      "lon": 132.78565
+    },
+    {
+      "station_id": "jp-rs-32-003",
+      "source_id": "0899",
+      "lat": 34.88939,
+      "lon": 132.07209
+    },
+    {
+      "station_id": "jp-rs-32-004",
+      "source_id": "0900",
+      "lat": 34.82014,
+      "lon": 131.97708
+    },
+    {
+      "station_id": "jp-rs-32-005",
+      "source_id": "0901",
+      "lat": 34.85332,
+      "lon": 132.51758
+    },
+    {
+      "station_id": "jp-rs-32-006",
+      "source_id": "0902",
+      "lat": 34.96805,
+      "lon": 132.64166
+    },
+    {
+      "station_id": "jp-rs-32-007",
+      "source_id": "0903",
+      "lat": 35.38929,
+      "lon": 132.68693
+    },
+    {
+      "station_id": "jp-rs-32-008",
+      "source_id": "0904",
+      "lat": 34.68778,
+      "lon": 132.02225
+    },
+    {
+      "station_id": "jp-rs-32-009",
+      "source_id": "0905",
+      "lat": 35.0958,
+      "lon": 133.12762
+    },
+    {
+      "station_id": "jp-rs-32-010",
+      "source_id": "0906",
+      "lat": 35.36833,
+      "lon": 133.18069
+    },
+    {
+      "station_id": "jp-rs-32-011",
+      "source_id": "0907",
+      "lat": 34.99861,
+      "lon": 132.71389
+    },
+    {
+      "station_id": "jp-rs-32-012",
+      "source_id": "0908",
+      "lat": 34.4426,
+      "lon": 131.86775
+    },
+    {
+      "station_id": "jp-rs-32-013",
+      "source_id": "0909",
+      "lat": 35.2906,
+      "lon": 132.6323
+    },
+    {
+      "station_id": "jp-rs-32-014",
+      "source_id": "0910",
+      "lat": 35.39578,
+      "lon": 132.86939
+    },
+    {
+      "station_id": "jp-rs-32-015",
+      "source_id": "0911",
+      "lat": 34.55315,
+      "lon": 131.80727
+    },
+    {
+      "station_id": "jp-rs-32-016",
+      "source_id": "0912",
+      "lat": 35.47457,
+      "lon": 132.95067
+    },
+    {
+      "station_id": "jp-rs-32-017",
+      "source_id": "0913",
+      "lat": 34.45018,
+      "lon": 131.76078
+    },
+    {
+      "station_id": "jp-rs-32-019",
+      "source_id": "0915",
+      "lat": 35.51812,
+      "lon": 133.13658
+    },
+    {
+      "station_id": "jp-rs-32-020",
+      "source_id": "0916",
+      "lat": 34.64328,
+      "lon": 132.09164
+    },
+    {
+      "station_id": "jp-rs-32-021",
+      "source_id": "0917",
+      "lat": 35.22715,
+      "lon": 133.08652
+    },
+    {
+      "station_id": "jp-rs-32-022",
+      "source_id": "0918",
+      "lat": 34.96608,
+      "lon": 132.47269
+    },
+    {
+      "station_id": "jp-rs-32-023",
+      "source_id": "0919",
+      "lat": 34.35316,
+      "lon": 131.94353
+    },
+    {
+      "station_id": "jp-rs-32-024",
+      "source_id": "0920",
+      "lat": 35.22213,
+      "lon": 132.5143
+    },
+    {
+      "station_id": "jp-rs-32-025",
+      "source_id": "0921",
+      "lat": 35.04536,
+      "lon": 132.29872
+    },
+    {
+      "station_id": "jp-rs-32-026",
+      "source_id": "0922",
+      "lat": 35.22031,
+      "lon": 132.96226
+    },
+    {
+      "station_id": "jp-rs-32-027",
+      "source_id": "0923",
+      "lat": 35.40943,
+      "lon": 133.31252
+    },
+    {
+      "station_id": "jp-rs-32-029",
+      "source_id": "0925",
+      "lat": 35.14596,
+      "lon": 132.41299
+    },
+    {
+      "station_id": "jp-rs-33-001",
+      "source_id": "0926",
+      "lat": 34.89287,
+      "lon": 133.81394
+    },
+    {
+      "station_id": "jp-rs-33-002",
+      "source_id": "0927",
+      "lat": 35.17574,
+      "lon": 133.57194
+    },
+    {
+      "station_id": "jp-rs-33-003",
+      "source_id": "0928",
+      "lat": 35.18006,
+      "lon": 134.33534
+    },
+    {
+      "station_id": "jp-rs-33-004",
+      "source_id": "0929",
+      "lat": 34.91209,
+      "lon": 133.94712
+    },
+    {
+      "station_id": "jp-rs-33-005",
+      "source_id": "0930",
+      "lat": 34.51963,
+      "lon": 133.92723
+    },
+    {
+      "station_id": "jp-rs-33-006",
+      "source_id": "0931",
+      "lat": 34.65685,
+      "lon": 134.16633
+    },
+    {
+      "station_id": "jp-rs-33-007",
+      "source_id": "0932",
+      "lat": 34.69136,
+      "lon": 134.20532
+    },
+    {
+      "station_id": "jp-rs-33-008",
+      "source_id": "0933",
+      "lat": 34.932,
+      "lon": 133.33181
+    },
+    {
+      "station_id": "jp-rs-33-009",
+      "source_id": "0934",
+      "lat": 35.29467,
+      "lon": 133.66792
+    },
+    {
+      "station_id": "jp-rs-33-010",
+      "source_id": "0935",
+      "lat": 35.2768,
+      "lon": 133.62359
+    },
+    {
+      "station_id": "jp-rs-33-011",
+      "source_id": "0936",
+      "lat": 35.01477,
+      "lon": 134.1509
+    },
+    {
+      "station_id": "jp-rs-33-012",
+      "source_id": "0937",
+      "lat": 35.22322,
+      "lon": 133.9227
+    },
+    {
+      "station_id": "jp-rs-33-013",
+      "source_id": "0938",
+      "lat": 35.05599,
+      "lon": 133.9229
+    },
+    {
+      "station_id": "jp-rs-33-014",
+      "source_id": "0939",
+      "lat": 34.99132,
+      "lon": 133.72546
+    },
+    {
+      "station_id": "jp-rs-33-015",
+      "source_id": "0940",
+      "lat": 34.81613,
+      "lon": 133.70517
+    },
+    {
+      "station_id": "jp-rs-33-016",
+      "source_id": "0941",
+      "lat": 34.47315,
+      "lon": 133.4993
+    },
+    {
+      "station_id": "jp-rs-33-017",
+      "source_id": "0942",
+      "lat": 34.62358,
+      "lon": 133.59289
+    },
+    {
+      "station_id": "jp-rs-34-001",
+      "source_id": "0943",
+      "lat": 34.78461,
+      "lon": 133.07118
+    },
+    {
+      "station_id": "jp-rs-34-002",
+      "source_id": "0944",
+      "lat": 34.88966,
+      "lon": 133.27578
+    },
+    {
+      "station_id": "jp-rs-34-003",
+      "source_id": "0945",
+      "lat": 34.67439,
+      "lon": 133.29984
+    },
+    {
+      "station_id": "jp-rs-34-004",
+      "source_id": "0946",
+      "lat": 34.64679,
+      "lon": 132.44293
+    },
+    {
+      "station_id": "jp-rs-34-005",
+      "source_id": "0947",
+      "lat": 34.57538,
+      "lon": 132.26985
+    },
+    {
+      "station_id": "jp-rs-34-006",
+      "source_id": "0948",
+      "lat": 34.50647,
+      "lon": 132.91388
+    },
+    {
+      "station_id": "jp-rs-34-007",
+      "source_id": "0949",
+      "lat": 34.39499,
+      "lon": 133.31713
+    },
+    {
+      "station_id": "jp-rs-34-008",
+      "source_id": "0950",
+      "lat": 34.38936,
+      "lon": 132.10457
+    },
+    {
+      "station_id": "jp-rs-34-009",
+      "source_id": "0951",
+      "lat": 34.85578,
+      "lon": 132.79678
+    },
+    {
+      "station_id": "jp-rs-34-010",
+      "source_id": "0952",
+      "lat": 34.89892,
+      "lon": 132.84966
+    },
+    {
+      "station_id": "jp-rs-34-011",
+      "source_id": "0953",
+      "lat": 34.51167,
+      "lon": 133.14448
+    },
+    {
+      "station_id": "jp-rs-34-012",
+      "source_id": "0954",
+      "lat": 34.67432,
+      "lon": 132.54176
+    },
+    {
+      "station_id": "jp-rs-34-013",
+      "source_id": "0955",
+      "lat": 34.72134,
+      "lon": 132.68099
+    },
+    {
+      "station_id": "jp-rs-34-014",
+      "source_id": "0956",
+      "lat": 34.53251,
+      "lon": 132.77549
+    },
+    {
+      "station_id": "jp-rs-34-015",
+      "source_id": "0957",
+      "lat": 34.34385,
+      "lon": 132.91226
+    },
+    {
+      "station_id": "jp-rs-34-016",
+      "source_id": "0958",
+      "lat": 34.39709,
+      "lon": 133.10419
+    },
+    {
+      "station_id": "jp-rs-34-017",
+      "source_id": "0959",
+      "lat": 35.02457,
+      "lon": 132.88095
+    },
+    {
+      "station_id": "jp-rs-34-018",
+      "source_id": "0960",
+      "lat": 34.59585,
+      "lon": 133.08359
+    },
+    {
+      "station_id": "jp-rs-34-019",
+      "source_id": "0961",
+      "lat": 34.57016,
+      "lon": 133.23601
+    },
+    {
+      "station_id": "jp-rs-34-021",
+      "source_id": "0963",
+      "lat": 34.43359,
+      "lon": 132.70286
+    },
+    {
+      "station_id": "jp-rs-35-001",
+      "source_id": "0964",
+      "lat": 34.49795,
+      "lon": 131.46829
+    },
+    {
+      "station_id": "jp-rs-35-002",
+      "source_id": "0965",
+      "lat": 34.36942,
+      "lon": 131.41315
+    },
+    {
+      "station_id": "jp-rs-35-003",
+      "source_id": "0966",
+      "lat": 34.28647,
+      "lon": 131.45967
+    },
+    {
+      "station_id": "jp-rs-35-004",
+      "source_id": "0967",
+      "lat": 34.02888,
+      "lon": 131.45731
+    },
+    {
+      "station_id": "jp-rs-35-005",
+      "source_id": "0968",
+      "lat": 34.64847,
+      "lon": 131.66494
+    },
+    {
+      "station_id": "jp-rs-35-006",
+      "source_id": "0969",
+      "lat": 33.90433,
+      "lon": 132.34155
+    },
+    {
+      "station_id": "jp-rs-35-007",
+      "source_id": "0970",
+      "lat": 34.12619,
+      "lon": 131.03197
+    },
+    {
+      "station_id": "jp-rs-35-008",
+      "source_id": "0971",
+      "lat": 34.43413,
+      "lon": 131.48273
+    },
+    {
+      "station_id": "jp-rs-35-009",
+      "source_id": "0972",
+      "lat": 34.30354,
+      "lon": 131.57646
+    },
+    {
+      "station_id": "jp-rs-35-010",
+      "source_id": "0973",
+      "lat": 34.27857,
+      "lon": 131.96923
+    },
+    {
+      "station_id": "jp-rs-35-011",
+      "source_id": "0974",
+      "lat": 34.23851,
+      "lon": 131.20839
+    },
+    {
+      "station_id": "jp-rs-35-012",
+      "source_id": "0975",
+      "lat": 34.21825,
+      "lon": 131.34412
+    },
+    {
+      "station_id": "jp-rs-35-013",
+      "source_id": "0976",
+      "lat": 34.2108,
+      "lon": 131.55933
+    },
+    {
+      "station_id": "jp-rs-35-014",
+      "source_id": "0977",
+      "lat": 34.4262,
+      "lon": 131.41442
+    },
+    {
+      "station_id": "jp-rs-35-015",
+      "source_id": "0978",
+      "lat": 34.43424,
+      "lon": 131.7699
+    },
+    {
+      "station_id": "jp-rs-35-016",
+      "source_id": "0979",
+      "lat": 34.48342,
+      "lon": 131.63222
+    },
+    {
+      "station_id": "jp-rs-35-017",
+      "source_id": "0980",
+      "lat": 34.19772,
+      "lon": 131.07697
+    },
+    {
+      "station_id": "jp-rs-35-018",
+      "source_id": "0981",
+      "lat": 34.01274,
+      "lon": 131.36922
+    },
+    {
+      "station_id": "jp-rs-35-019",
+      "source_id": "0982",
+      "lat": 34.38871,
+      "lon": 131.32169
+    },
+    {
+      "station_id": "jp-rs-35-020",
+      "source_id": "0983",
+      "lat": 34.31063,
+      "lon": 130.88876
+    },
+    {
+      "station_id": "jp-rs-35-021",
+      "source_id": "0984",
+      "lat": 34.07472,
+      "lon": 131.6882
+    },
+    {
+      "station_id": "jp-rs-35-022",
+      "source_id": "0985",
+      "lat": 33.83459,
+      "lon": 132.11673
+    },
+    {
+      "station_id": "jp-rs-35-023",
+      "source_id": "0986",
+      "lat": 34.03822,
+      "lon": 131.59771
+    },
+    {
+      "station_id": "jp-rs-35-024",
+      "source_id": "0987",
+      "lat": 34.38803,
+      "lon": 131.20351
+    },
+    {
+      "station_id": "jp-rs-36-001",
+      "source_id": "0988",
+      "lat": 34.04263,
+      "lon": 134.05993
+    },
+    {
+      "station_id": "jp-rs-36-002",
+      "source_id": "0989",
+      "lat": 33.86316,
+      "lon": 134.50175
+    },
+    {
+      "station_id": "jp-rs-36-003",
+      "source_id": "0990",
+      "lat": 33.5691,
+      "lon": 134.30723
+    },
+    {
+      "station_id": "jp-rs-36-004",
+      "source_id": "0991",
+      "lat": 34.15092,
+      "lon": 134.35247
+    },
+    {
+      "station_id": "jp-rs-36-005",
+      "source_id": "0992",
+      "lat": 33.88886,
+      "lon": 133.81099
+    },
+    {
+      "station_id": "jp-rs-36-006",
+      "source_id": "0993",
+      "lat": 33.86897,
+      "lon": 134.5546
+    },
+    {
+      "station_id": "jp-rs-36-007",
+      "source_id": "0994",
+      "lat": 33.95304,
+      "lon": 134.66768
+    },
+    {
+      "station_id": "jp-rs-36-008",
+      "source_id": "0995",
+      "lat": 33.79765,
+      "lon": 134.44603
+    },
+    {
+      "station_id": "jp-rs-36-009",
+      "source_id": "0996",
+      "lat": 33.97357,
+      "lon": 134.36779
+    },
+    {
+      "station_id": "jp-rs-36-010",
+      "source_id": "0997",
+      "lat": 34.06722,
+      "lon": 134.14675
+    },
+    {
+      "station_id": "jp-rs-36-011",
+      "source_id": "0998",
+      "lat": 34.0505,
+      "lon": 133.93236
+    },
+    {
+      "station_id": "jp-rs-36-012",
+      "source_id": "0999",
+      "lat": 33.72991,
+      "lon": 134.53003
+    },
+    {
+      "station_id": "jp-rs-36-013",
+      "source_id": "1000",
+      "lat": 34.16378,
+      "lon": 134.49909
+    },
+    {
+      "station_id": "jp-rs-36-014",
+      "source_id": "1001",
+      "lat": 33.88118,
+      "lon": 133.7602
+    },
+    {
+      "station_id": "jp-rs-36-015",
+      "source_id": "1002",
+      "lat": 33.9323,
+      "lon": 134.5232
+    },
+    {
+      "station_id": "jp-rs-36-016",
+      "source_id": "1003",
+      "lat": 34.05454,
+      "lon": 134.05721
+    },
+    {
+      "station_id": "jp-rs-36-017",
+      "source_id": "1004",
+      "lat": 34.13632,
+      "lon": 134.47397
+    },
+    {
+      "station_id": "jp-rs-36-018",
+      "source_id": "1005",
+      "lat": 34.15835,
+      "lon": 134.57979
+    },
+    {
+      "station_id": "jp-rs-37-001",
+      "source_id": "1006",
+      "lat": 34.35262,
+      "lon": 133.82619
+    },
+    {
+      "station_id": "jp-rs-37-002",
+      "source_id": "1007",
+      "lat": 34.28549,
+      "lon": 134.25316
+    },
+    {
+      "station_id": "jp-rs-37-003",
+      "source_id": "1008",
+      "lat": 34.13154,
+      "lon": 133.64335
+    },
+    {
+      "station_id": "jp-rs-37-004",
+      "source_id": "1009",
+      "lat": 34.22639,
+      "lon": 133.7222
+    },
+    {
+      "station_id": "jp-rs-37-005",
+      "source_id": "1010",
+      "lat": 34.47282,
+      "lon": 134.27365
+    },
+    {
+      "station_id": "jp-rs-37-006",
+      "source_id": "1011",
+      "lat": 34.47108,
+      "lon": 134.23607
+    },
+    {
+      "station_id": "jp-rs-37-007",
+      "source_id": "1012",
+      "lat": 34.15503,
+      "lon": 133.82198
+    },
+    {
+      "station_id": "jp-rs-37-008",
+      "source_id": "1013",
+      "lat": 34.2585,
+      "lon": 134.24226
+    },
+    {
+      "station_id": "jp-rs-37-009",
+      "source_id": "1014",
+      "lat": 34.16997,
+      "lon": 134.08241
+    },
+    {
+      "station_id": "jp-rs-37-010",
+      "source_id": "1015",
+      "lat": 34.25047,
+      "lon": 133.91658
+    },
+    {
+      "station_id": "jp-rs-37-011",
+      "source_id": "1016",
+      "lat": 34.09504,
+      "lon": 134.00799
+    },
+    {
+      "station_id": "jp-rs-37-013",
+      "source_id": "1018",
+      "lat": 34.04277,
+      "lon": 133.60086
+    },
+    {
+      "station_id": "jp-rs-37-014",
+      "source_id": "1019",
+      "lat": 34.11036,
+      "lon": 133.79823
+    },
+    {
+      "station_id": "jp-rs-37-015",
+      "source_id": "1020",
+      "lat": 34.53389,
+      "lon": 134.24186
+    },
+    {
+      "station_id": "jp-rs-37-016",
+      "source_id": "1021",
+      "lat": 34.22109,
+      "lon": 134.17428
+    },
+    {
+      "station_id": "jp-rs-37-017",
+      "source_id": "1022",
+      "lat": 34.23962,
+      "lon": 134.00706
+    },
+    {
+      "station_id": "jp-rs-37-018",
+      "source_id": "1023",
+      "lat": 34.33351,
+      "lon": 134.15705
+    },
+    {
+      "station_id": "jp-rs-38-001",
+      "source_id": "1024",
+      "lat": 33.44754,
+      "lon": 132.25812
+    },
+    {
+      "station_id": "jp-rs-38-004",
+      "source_id": "1027",
+      "lat": 33.64082,
+      "lon": 132.79969
+    },
+    {
+      "station_id": "jp-rs-38-005",
+      "source_id": "1028",
+      "lat": 33.68533,
+      "lon": 132.6342
+    },
+    {
+      "station_id": "jp-rs-38-006",
+      "source_id": "1029",
+      "lat": 33.555,
+      "lon": 132.65844
+    },
+    {
+      "station_id": "jp-rs-38-007",
+      "source_id": "1030",
+      "lat": 33.48086,
+      "lon": 132.30754
+    },
+    {
+      "station_id": "jp-rs-38-008",
+      "source_id": "1031",
+      "lat": 33.37985,
+      "lon": 132.74949
+    },
+    {
+      "station_id": "jp-rs-38-009",
+      "source_id": "1032",
+      "lat": 32.95891,
+      "lon": 132.56166
+    },
+    {
+      "station_id": "jp-rs-38-010",
+      "source_id": "1033",
+      "lat": 33.99287,
+      "lon": 133.04873
+    },
+    {
+      "station_id": "jp-rs-38-011",
+      "source_id": "1034",
+      "lat": 33.22953,
+      "lon": 132.71006
+    },
+    {
+      "station_id": "jp-rs-38-012",
+      "source_id": "1035",
+      "lat": 33.2538,
+      "lon": 132.68704
+    },
+    {
+      "station_id": "jp-rs-38-013",
+      "source_id": "1036",
+      "lat": 34.20231,
+      "lon": 133.07561
+    },
+    {
+      "station_id": "jp-rs-38-014",
+      "source_id": "1037",
+      "lat": 34.25433,
+      "lon": 133.05429
+    },
+    {
+      "station_id": "jp-rs-38-015",
+      "source_id": "1038",
+      "lat": 34.24908,
+      "lon": 133.00549
+    },
+    {
+      "station_id": "jp-rs-38-017",
+      "source_id": "1040",
+      "lat": 33.6143,
+      "lon": 132.9698
+    },
+    {
+      "station_id": "jp-rs-38-018",
+      "source_id": "1041",
+      "lat": 33.46087,
+      "lon": 132.67725
+    },
+    {
+      "station_id": "jp-rs-38-019",
+      "source_id": "1042",
+      "lat": 34.12778,
+      "lon": 133.02146
+    },
+    {
+      "station_id": "jp-rs-38-020",
+      "source_id": "1043",
+      "lat": 33.99672,
+      "lon": 132.77199
+    },
+    {
+      "station_id": "jp-rs-38-021",
+      "source_id": "1044",
+      "lat": 33.28614,
+      "lon": 132.59588
+    },
+    {
+      "station_id": "jp-rs-38-022",
+      "source_id": "1045",
+      "lat": 33.5685,
+      "lon": 132.80072
+    },
+    {
+      "station_id": "jp-rs-38-023",
+      "source_id": "1046",
+      "lat": 33.2224,
+      "lon": 132.55828
+    },
+    {
+      "station_id": "jp-rs-38-024",
+      "source_id": "1047",
+      "lat": 33.92395,
+      "lon": 133.64087
+    },
+    {
+      "station_id": "jp-rs-38-025",
+      "source_id": "1048",
+      "lat": 33.45887,
+      "lon": 132.41836
+    },
+    {
+      "station_id": "jp-rs-38-026",
+      "source_id": "1049",
+      "lat": 33.1395,
+      "lon": 132.52106
+    },
+    {
+      "station_id": "jp-rs-38-027",
+      "source_id": "1050",
+      "lat": 33.35526,
+      "lon": 132.52747
+    },
+    {
+      "station_id": "jp-rs-38-028",
+      "source_id": "1051",
+      "lat": 33.66147,
+      "lon": 132.8984
+    },
+    {
+      "station_id": "jp-rs-38-029",
+      "source_id": "1052",
+      "lat": 33.66999,
+      "lon": 132.69476
+    },
+    {
+      "station_id": "jp-rs-39-001",
+      "source_id": "1053",
+      "lat": 33.75103,
+      "lon": 133.66332
+    },
+    {
+      "station_id": "jp-rs-39-002",
+      "source_id": "1054",
+      "lat": 32.916,
+      "lon": 132.7126
+    },
+    {
+      "station_id": "jp-rs-39-003",
+      "source_id": "1055",
+      "lat": 32.82913,
+      "lon": 132.70946
+    },
+    {
+      "station_id": "jp-rs-39-004",
+      "source_id": "1056",
+      "lat": 33.1821,
+      "lon": 132.97163
+    },
+    {
+      "station_id": "jp-rs-39-005",
+      "source_id": "1057",
+      "lat": 33.38824,
+      "lon": 132.94516
+    },
+    {
+      "station_id": "jp-rs-39-006",
+      "source_id": "1058",
+      "lat": 33.61116,
+      "lon": 133.64193
+    },
+    {
+      "station_id": "jp-rs-39-007",
+      "source_id": "1059",
+      "lat": 33.6485,
+      "lon": 133.78285
+    },
+    {
+      "station_id": "jp-rs-39-008",
+      "source_id": "1060",
+      "lat": 33.42675,
+      "lon": 133.09989
+    },
+    {
+      "station_id": "jp-rs-39-009",
+      "source_id": "1061",
+      "lat": 33.30676,
+      "lon": 134.11008
+    },
+    {
+      "station_id": "jp-rs-39-010",
+      "source_id": "1062",
+      "lat": 33.57351,
+      "lon": 133.36605
+    },
+    {
+      "station_id": "jp-rs-39-011",
+      "source_id": "1063",
+      "lat": 33.74232,
+      "lon": 133.54453
+    },
+    {
+      "station_id": "jp-rs-39-012",
+      "source_id": "1064",
+      "lat": 33.47059,
+      "lon": 133.9443
+    },
+    {
+      "station_id": "jp-rs-39-013",
+      "source_id": "1065",
+      "lat": 33.38762,
+      "lon": 133.27474
+    },
+    {
+      "station_id": "jp-rs-39-014",
+      "source_id": "1066",
+      "lat": 33.23125,
+      "lon": 133.14957
+    },
+    {
+      "station_id": "jp-rs-39-015",
+      "source_id": "1067",
+      "lat": 33.77942,
+      "lon": 133.30749
+    },
+    {
+      "station_id": "jp-rs-39-016",
+      "source_id": "1068",
+      "lat": 32.79348,
+      "lon": 132.88346
+    },
+    {
+      "station_id": "jp-rs-39-017",
+      "source_id": "1069",
+      "lat": 33.53401,
+      "lon": 133.75418
+    },
+    {
+      "station_id": "jp-rs-39-018",
+      "source_id": "1070",
+      "lat": 33.64351,
+      "lon": 133.3284
+    },
+    {
+      "station_id": "jp-rs-39-019",
+      "source_id": "1071",
+      "lat": 33.43007,
+      "lon": 134.00788
+    },
+    {
+      "station_id": "jp-rs-39-020",
+      "source_id": "1072",
+      "lat": 33.03424,
+      "lon": 133.02777
+    },
+    {
+      "station_id": "jp-rs-39-021",
+      "source_id": "1073",
+      "lat": 33.22364,
+      "lon": 132.83522
+    },
+    {
+      "station_id": "jp-rs-39-022",
+      "source_id": "1074",
+      "lat": 33.08721,
+      "lon": 133.10166
+    },
+    {
+      "station_id": "jp-rs-39-023",
+      "source_id": "1075",
+      "lat": 33.17317,
+      "lon": 132.78907
+    },
+    {
+      "station_id": "jp-rs-39-024",
+      "source_id": "1076",
+      "lat": 33.32227,
+      "lon": 133.23473
+    },
+    {
+      "station_id": "jp-rs-39-025",
+      "source_id": "1077",
+      "lat": 33.50308,
+      "lon": 133.31738
+    },
+    {
+      "station_id": "jp-rs-40-001",
+      "source_id": "1079",
+      "lat": 33.3537,
+      "lon": 130.78488
+    },
+    {
+      "station_id": "jp-rs-40-002",
+      "source_id": "1080",
+      "lat": 33.614,
+      "lon": 131.10091
+    },
+    {
+      "station_id": "jp-rs-40-003",
+      "source_id": "1081",
+      "lat": 33.4652,
+      "lon": 130.82599
+    },
+    {
+      "station_id": "jp-rs-40-004",
+      "source_id": "1082",
+      "lat": 33.58868,
+      "lon": 131.15422
+    },
+    {
+      "station_id": "jp-rs-40-005",
+      "source_id": "1083",
+      "lat": 33.33419,
+      "lon": 130.81824
+    },
+    {
+      "station_id": "jp-rs-40-008",
+      "source_id": "1086",
+      "lat": 33.5639,
+      "lon": 130.7132
+    },
+    {
+      "station_id": "jp-rs-40-009",
+      "source_id": "1087",
+      "lat": 33.54963,
+      "lon": 130.86005
+    },
+    {
+      "station_id": "jp-rs-40-010",
+      "source_id": "1088",
+      "lat": 33.84839,
+      "lon": 130.50389
+    },
+    {
+      "station_id": "jp-rs-40-011",
+      "source_id": "1089",
+      "lat": 33.31922,
+      "lon": 130.5941
+    },
+    {
+      "station_id": "jp-rs-40-012",
+      "source_id": "1090",
+      "lat": 33.67682,
+      "lon": 130.86031
+    },
+    {
+      "station_id": "jp-rs-40-013",
+      "source_id": "1091",
+      "lat": 33.218,
+      "lon": 130.43801
+    },
+    {
+      "station_id": "jp-rs-40-014",
+      "source_id": "1092",
+      "lat": 33.62629,
+      "lon": 130.84518
+    },
+    {
+      "station_id": "jp-rs-40-017",
+      "source_id": "1095",
+      "lat": 33.46732,
+      "lon": 130.6238
+    },
+    {
+      "station_id": "jp-rs-41-001",
+      "source_id": "1096",
+      "lat": 33.07477,
+      "lon": 130.14528
+    },
+    {
+      "station_id": "jp-rs-41-002",
+      "source_id": "1097",
+      "lat": 33.31112,
+      "lon": 130.07234
+    },
+    {
+      "station_id": "jp-rs-41-003",
+      "source_id": "1098",
+      "lat": 33.3136,
+      "lon": 129.92918
+    },
+    {
+      "station_id": "jp-rs-41-004",
+      "source_id": "1099",
+      "lat": 33.52832,
+      "lon": 129.87376
+    },
+    {
+      "station_id": "jp-rs-41-005",
+      "source_id": "1100",
+      "lat": 33.19168,
+      "lon": 129.95593
+    },
+    {
+      "station_id": "jp-rs-41-006",
+      "source_id": "1101",
+      "lat": 33.33928,
+      "lon": 130.25769
+    },
+    {
+      "station_id": "jp-rs-41-007",
+      "source_id": "1102",
+      "lat": 33.38086,
+      "lon": 130.39715
+    },
+    {
+      "station_id": "jp-rs-41-008",
+      "source_id": "1103",
+      "lat": 33.04724,
+      "lon": 130.16929
+    },
+    {
+      "station_id": "jp-rs-41-009",
+      "source_id": "1104",
+      "lat": 33.17723,
+      "lon": 130.19572
+    },
+    {
+      "station_id": "jp-rs-41-010",
+      "source_id": "1105",
+      "lat": 33.10638,
+      "lon": 129.99786
+    },
+    {
+      "station_id": "jp-rs-42-001",
+      "source_id": "1107",
+      "lat": 33.35526,
+      "lon": 129.43372
+    },
+    {
+      "station_id": "jp-rs-42-003",
+      "source_id": "1109",
+      "lat": 33.31806,
+      "lon": 129.60268
+    },
+    {
+      "station_id": "jp-rs-42-004",
+      "source_id": "1110",
+      "lat": 33.03567,
+      "lon": 129.91958
+    },
+    {
+      "station_id": "jp-rs-42-005",
+      "source_id": "1111",
+      "lat": 33.04283,
+      "lon": 129.69606
+    },
+    {
+      "station_id": "jp-rs-42-006",
+      "source_id": "1112",
+      "lat": 32.83579,
+      "lon": 129.70412
+    },
+    {
+      "station_id": "jp-rs-42-007",
+      "source_id": "1113",
+      "lat": 33.3483,
+      "lon": 129.70185
+    },
+    {
+      "station_id": "jp-rs-42-008",
+      "source_id": "1114",
+      "lat": 32.73835,
+      "lon": 128.69
+    },
+    {
+      "station_id": "jp-rs-42-009",
+      "source_id": "1115",
+      "lat": 33.43362,
+      "lon": 129.78242
+    },
+    {
+      "station_id": "jp-rs-42-010",
+      "source_id": "1116",
+      "lat": 33.20144,
+      "lon": 129.67194
+    },
+    {
+      "station_id": "jp-rs-42-011",
+      "source_id": "1117",
+      "lat": 32.88526,
+      "lon": 130.00731
+    },
+    {
+      "station_id": "jp-rs-42-012",
+      "source_id": "1118",
+      "lat": 32.78537,
+      "lon": 130.04601
+    },
+    {
+      "station_id": "jp-rs-43-001",
+      "source_id": "1119",
+      "lat": 33.12311,
+      "lon": 131.06474
+    },
+    {
+      "station_id": "jp-rs-43-002",
+      "source_id": "1120",
+      "lat": 32.95965,
+      "lon": 131.19731
+    },
+    {
+      "station_id": "jp-rs-43-003",
+      "source_id": "1121",
+      "lat": 32.93118,
+      "lon": 130.8302
+    },
+    {
+      "station_id": "jp-rs-43-004",
+      "source_id": "1122",
+      "lat": 32.88105,
+      "lon": 130.89069
+    },
+    {
+      "station_id": "jp-rs-43-006",
+      "source_id": "1124",
+      "lat": 32.63354,
+      "lon": 130.62923
+    },
+    {
+      "station_id": "jp-rs-43-007",
+      "source_id": "1125",
+      "lat": 32.50433,
+      "lon": 130.30548
+    },
+    {
+      "station_id": "jp-rs-43-009",
+      "source_id": "1127",
+      "lat": 32.98037,
+      "lon": 130.7702
+    },
+    {
+      "station_id": "jp-rs-43-010",
+      "source_id": "1128",
+      "lat": 32.92505,
+      "lon": 130.77146
+    },
+    {
+      "station_id": "jp-rs-43-011",
+      "source_id": "1129",
+      "lat": 32.97349,
+      "lon": 130.60226
+    },
+    {
+      "station_id": "jp-rs-43-012",
+      "source_id": "1130",
+      "lat": 32.69064,
+      "lon": 131.09159
+    },
+    {
+      "station_id": "jp-rs-43-013",
+      "source_id": "1131",
+      "lat": 32.68847,
+      "lon": 130.9906
+    },
+    {
+      "station_id": "jp-rs-43-014",
+      "source_id": "1132",
+      "lat": 32.57718,
+      "lon": 130.69513
+    },
+    {
+      "station_id": "jp-rs-43-015",
+      "source_id": "1133",
+      "lat": 32.20561,
+      "lon": 130.8449
+    },
+    {
+      "station_id": "jp-rs-43-016",
+      "source_id": "1134",
+      "lat": 32.36459,
+      "lon": 130.51274
+    },
+    {
+      "station_id": "jp-rs-43-018",
+      "source_id": "1136",
+      "lat": 32.66229,
+      "lon": 130.52281
+    },
+    {
+      "station_id": "jp-rs-43-019",
+      "source_id": "1137",
+      "lat": 32.93701,
+      "lon": 131.08088
+    },
+    {
+      "station_id": "jp-rs-43-020",
+      "source_id": "1138",
+      "lat": 32.19911,
+      "lon": 130.38178
+    },
+    {
+      "station_id": "jp-rs-43-021",
+      "source_id": "1139",
+      "lat": 32.65105,
+      "lon": 130.69836
+    },
+    {
+      "station_id": "jp-rs-43-025",
+      "source_id": "1143",
+      "lat": 32.5768,
+      "lon": 130.42036
+    },
+    {
+      "station_id": "jp-rs-43-026",
+      "source_id": "1144",
+      "lat": 32.194,
+      "lon": 130.02734
+    },
+    {
+      "station_id": "jp-rs-43-027",
+      "source_id": "1145",
+      "lat": 32.81846,
+      "lon": 131.04116
+    },
+    {
+      "station_id": "jp-rs-43-029",
+      "source_id": "1147",
+      "lat": 32.90819,
+      "lon": 130.6934
+    },
+    {
+      "station_id": "jp-rs-43-030",
+      "source_id": "1148",
+      "lat": 32.30318,
+      "lon": 130.50814
+    },
+    {
+      "station_id": "jp-rs-43-031",
+      "source_id": "1149",
+      "lat": 32.3168,
+      "lon": 130.02539
+    },
+    {
+      "station_id": "jp-rs-43-032",
+      "source_id": "1150",
+      "lat": 32.54552,
+      "lon": 130.13125
+    },
+    {
+      "station_id": "jp-rs-43-033",
+      "source_id": "1151",
+      "lat": 32.19341,
+      "lon": 130.78933
+    },
+    {
+      "station_id": "jp-rs-43-034",
+      "source_id": "1152",
+      "lat": 32.38489,
+      "lon": 130.12645
+    },
+    {
+      "station_id": "jp-rs-43-037",
+      "source_id": "1155",
+      "lat": 32.99115,
+      "lon": 130.42792
+    },
+    {
+      "station_id": "jp-rs-44-001",
+      "source_id": "1157",
+      "lat": 32.96569,
+      "lon": 131.45237
+    },
+    {
+      "station_id": "jp-rs-44-003",
+      "source_id": "1159",
+      "lat": 32.98546,
+      "lon": 131.34072
+    },
+    {
+      "station_id": "jp-rs-44-004",
+      "source_id": "1160",
+      "lat": 33.24711,
+      "lon": 131.82776
+    },
+    {
+      "station_id": "jp-rs-44-005",
+      "source_id": "1161",
+      "lat": 33.40657,
+      "lon": 131.06188
+    },
+    {
+      "station_id": "jp-rs-44-006",
+      "source_id": "1162",
+      "lat": 33.48952,
+      "lon": 131.17482
+    },
+    {
+      "station_id": "jp-rs-44-007",
+      "source_id": "1163",
+      "lat": 33.00262,
+      "lon": 131.44813
+    },
+    {
+      "station_id": "jp-rs-44-008",
+      "source_id": "1164",
+      "lat": 33.42399,
+      "lon": 131.32014
+    },
+    {
+      "station_id": "jp-rs-44-009",
+      "source_id": "1165",
+      "lat": 33.11233,
+      "lon": 130.96159
+    },
+    {
+      "station_id": "jp-rs-44-010",
+      "source_id": "1166",
+      "lat": 32.96458,
+      "lon": 131.83849
+    },
+    {
+      "station_id": "jp-rs-44-012",
+      "source_id": "1168",
+      "lat": 32.97141,
+      "lon": 131.51761
+    },
+    {
+      "station_id": "jp-rs-44-013",
+      "source_id": "1169",
+      "lat": 33.26066,
+      "lon": 131.32778
+    },
+    {
+      "station_id": "jp-rs-44-014",
+      "source_id": "1170",
+      "lat": 33.02865,
+      "lon": 131.62174
+    },
+    {
+      "station_id": "jp-rs-44-015",
+      "source_id": "1171",
+      "lat": 33.54548,
+      "lon": 131.73966
+    },
+    {
+      "station_id": "jp-rs-44-016",
+      "source_id": "1172",
+      "lat": 33.24817,
+      "lon": 130.97198
+    },
+    {
+      "station_id": "jp-rs-44-017",
+      "source_id": "1173",
+      "lat": 32.8019,
+      "lon": 131.92433
+    },
+    {
+      "station_id": "jp-rs-44-018",
+      "source_id": "1174",
+      "lat": 33.07116,
+      "lon": 131.38413
+    },
+    {
+      "station_id": "jp-rs-44-019",
+      "source_id": "1175",
+      "lat": 33.03646,
+      "lon": 131.50285
+    },
+    {
+      "station_id": "jp-rs-44-020",
+      "source_id": "1176",
+      "lat": 33.68029,
+      "lon": 131.60539
+    },
+    {
+      "station_id": "jp-rs-44-021",
+      "source_id": "1177",
+      "lat": 33.28952,
+      "lon": 131.15697
+    },
+    {
+      "station_id": "jp-rs-44-022",
+      "source_id": "1178",
+      "lat": 32.9564,
+      "lon": 131.29417
+    },
+    {
+      "station_id": "jp-rs-44-023",
+      "source_id": "1179",
+      "lat": 33.55114,
+      "lon": 131.21316
+    },
+    {
+      "station_id": "jp-rs-44-024",
+      "source_id": "1180",
+      "lat": 33.26587,
+      "lon": 131.06839
+    },
+    {
+      "station_id": "jp-rs-44-026",
+      "source_id": "1182",
+      "lat": 33.25593,
+      "lon": 131.55566
+    },
+    {
+      "station_id": "jp-rs-45-001",
+      "source_id": "1183",
+      "lat": 31.94581,
+      "lon": 131.34063
+    },
+    {
+      "station_id": "jp-rs-45-002",
+      "source_id": "1184",
+      "lat": 32.66638,
+      "lon": 131.70442
+    },
+    {
+      "station_id": "jp-rs-45-003",
+      "source_id": "1185",
+      "lat": 32.66065,
+      "lon": 131.38841
+    },
+    {
+      "station_id": "jp-rs-45-004",
+      "source_id": "1186",
+      "lat": 31.79439,
+      "lon": 131.20265
+    },
+    {
+      "station_id": "jp-rs-45-005",
+      "source_id": "1187",
+      "lat": 32.68497,
+      "lon": 131.80088
+    },
+    {
+      "station_id": "jp-rs-45-006",
+      "source_id": "1188",
+      "lat": 31.79665,
+      "lon": 131.30737
+    },
+    {
+      "station_id": "jp-rs-45-007",
+      "source_id": "1189",
+      "lat": 31.64187,
+      "lon": 131.26639
+    },
+    {
+      "station_id": "jp-rs-45-008",
+      "source_id": "1190",
+      "lat": 32.39111,
+      "lon": 131.51295
+    },
+    {
+      "station_id": "jp-rs-45-009",
+      "source_id": "1191",
+      "lat": 31.76881,
+      "lon": 131.09526
+    },
+    {
+      "station_id": "jp-rs-45-010",
+      "source_id": "1192",
+      "lat": 31.96473,
+      "lon": 131.08174
+    },
+    {
+      "station_id": "jp-rs-45-011",
+      "source_id": "1193",
+      "lat": 31.50298,
+      "lon": 131.37838
+    },
+    {
+      "station_id": "jp-rs-45-012",
+      "source_id": "1194",
+      "lat": 32.34322,
+      "lon": 131.62412
+    },
+    {
+      "station_id": "jp-rs-45-013",
+      "source_id": "1195",
+      "lat": 32.70856,
+      "lon": 131.30084
+    },
+    {
+      "station_id": "jp-rs-45-014",
+      "source_id": "1196",
+      "lat": 31.76891,
+      "lon": 131.47851
+    },
+    {
+      "station_id": "jp-rs-45-015",
+      "source_id": "1197",
+      "lat": 32.26026,
+      "lon": 131.55765
+    },
+    {
+      "station_id": "jp-rs-45-016",
+      "source_id": "1198",
+      "lat": 32.05018,
+      "lon": 130.80558
+    },
+    {
+      "station_id": "jp-rs-45-017",
+      "source_id": "1199",
+      "lat": 32.5954,
+      "lon": 131.49167
+    },
+    {
+      "station_id": "jp-rs-45-018",
+      "source_id": "1200",
+      "lat": 31.46265,
+      "lon": 131.22806
+    },
+    {
+      "station_id": "jp-rs-46-001",
+      "source_id": "1202",
+      "lat": 31.37923,
+      "lon": 130.54526
+    },
+    {
+      "station_id": "jp-rs-46-002",
+      "source_id": "1203",
+      "lat": 31.86355,
+      "lon": 130.85213
+    },
+    {
+      "station_id": "jp-rs-46-003",
+      "source_id": "1204",
+      "lat": 31.79642,
+      "lon": 130.4075
+    },
+    {
+      "station_id": "jp-rs-46-004",
+      "source_id": "1205",
+      "lat": 31.58173,
+      "lon": 131.04242
+    },
+    {
+      "station_id": "jp-rs-46-005",
+      "source_id": "1206",
+      "lat": 31.94598,
+      "lon": 130.21645
+    },
+    {
+      "station_id": "jp-rs-46-006",
+      "source_id": "1207",
+      "lat": 32.16197,
+      "lon": 130.10927
+    },
+    {
+      "station_id": "jp-rs-46-007",
+      "source_id": "1208",
+      "lat": 31.43811,
+      "lon": 131.03078
+    },
+    {
+      "station_id": "jp-rs-46-008",
+      "source_id": "1209",
+      "lat": 31.18564,
+      "lon": 130.76727
+    },
+    {
+      "station_id": "jp-rs-46-009",
+      "source_id": "1210",
+      "lat": 31.41262,
+      "lon": 130.4328
+    },
+    {
+      "station_id": "jp-rs-46-010",
+      "source_id": "1211",
+      "lat": 28.25929,
+      "lon": 129.40936
+    },
+    {
+      "station_id": "jp-rs-46-011",
+      "source_id": "1212",
+      "lat": 31.58935,
+      "lon": 130.59887
+    },
+    {
+      "station_id": "jp-rs-46-012",
+      "source_id": "1213",
+      "lat": 31.46489,
+      "lon": 130.34543
+    },
+    {
+      "station_id": "jp-rs-46-013",
+      "source_id": "1214",
+      "lat": 31.59026,
+      "lon": 130.99042
+    },
+    {
+      "station_id": "jp-rs-46-014",
+      "source_id": "1215",
+      "lat": 31.72882,
+      "lon": 130.99867
+    },
+    {
+      "station_id": "jp-rs-46-015",
+      "source_id": "1216",
+      "lat": 31.30207,
+      "lon": 130.58958
+    },
+    {
+      "station_id": "jp-rs-46-016",
+      "source_id": "1217",
+      "lat": 31.55874,
+      "lon": 130.74544
+    },
+    {
+      "station_id": "jp-rs-46-017",
+      "source_id": "1218",
+      "lat": 31.68835,
+      "lon": 130.97027
+    },
+    {
+      "station_id": "jp-rs-46-018",
+      "source_id": "1219",
+      "lat": 32.10845,
+      "lon": 130.17038
+    },
+    {
+      "station_id": "jp-rs-46-019",
+      "source_id": "1220",
+      "lat": 31.20289,
+      "lon": 130.63487
+    },
+    {
+      "station_id": "jp-rs-46-020",
+      "source_id": "1221",
+      "lat": 31.27468,
+      "lon": 130.79298
+    },
+    {
+      "station_id": "jp-rs-46-021",
+      "source_id": "1222",
+      "lat": 31.50013,
+      "lon": 130.92411
+    },
+    {
+      "station_id": "jp-rs-46-022",
+      "source_id": "1223",
+      "lat": 31.46843,
+      "lon": 130.69828
+    },
+    {
+      "station_id": "jp-rs-46-023",
+      "source_id": "1224",
+      "lat": 27.82653,
+      "lon": 128.95441
+    },
+    {
+      "station_id": "jp-rs-47-001",
+      "source_id": "1225",
+      "lat": 26.55214,
+      "lon": 127.96928
+    },
+    {
+      "station_id": "jp-rs-47-002",
+      "source_id": "1226",
+      "lat": 26.661,
+      "lon": 128.10207
+    },
+    {
+      "station_id": "jp-rs-47-003",
+      "source_id": "1227",
+      "lat": 26.73192,
+      "lon": 128.16945
+    },
+    {
+      "station_id": "jp-rs-47-004",
+      "source_id": "1228",
+      "lat": 26.36794,
+      "lon": 127.77419
+    },
+    {
+      "station_id": "jp-rs-47-005",
+      "source_id": "1229",
+      "lat": 26.39854,
+      "lon": 127.75795
+    },
+    {
+      "station_id": "jp-rs-47-006",
+      "source_id": "1230",
+      "lat": 26.15742,
+      "lon": 127.65555
+    },
+    {
+      "station_id": "jp-rs-47-007",
+      "source_id": "1231",
+      "lat": 26.13829,
+      "lon": 127.66155
+    },
+    {
+      "station_id": "jp-rs-47-008",
+      "source_id": "1232",
+      "lat": 26.47362,
+      "lon": 127.95197
+    },
+    {
+      "station_id": "jp-rs-47-009",
+      "source_id": "1233",
+      "lat": 26.63102,
+      "lon": 128.15356
+    },
+    {
+      "station_id": "jp-rs-47-010",
+      "source_id": "1234",
+      "lat": 26.705,
+      "lon": 128.28075
+    }
+  ],
+  "version": "2027-01-02.osm.1",
+  "station_count": 1234,
+  "coordinate_count": 1165,
+  "missing_count": 69,
+  "processor": "みちめぐり（村上徹・開発補助）",
+  "note": "代表点。入口・最新の営業状態・現地精度は未保証。欠落は登録DBとのID照合でnull。OSM由来座標のみ。"
+}

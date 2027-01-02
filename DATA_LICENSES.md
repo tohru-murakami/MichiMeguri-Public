@@ -1,20 +1,16 @@
-# みちめぐり R2.15-review.2 — 収録データと第三者ライセンス
+# データ出典・ライセンス（R2.16-review.1）
+2027-01-02。非公式・無料の評価用。アプリ内の設定 > アプリ情報にも掲載。
 
-2027-01-01 資料確認。担当者によるレビューのための非公式・無料・非商用の候補版。紙のスタンプ帳や公式アプリを代替しない。公式ロゴ・スタンプ印影は収録していない。コードの MIT とデータの利用条件は別である。
+| 対象 | 出典・利用条件 |
+|---|---|
+| 登録情報 `catalog.json` | [国土交通省「道の駅」登録一覧](https://www.mlit.go.jp/road/Michi-no-Eki/list.html)（2026-09-04）を名称・市町村・登録情報に抽出、既存ID付与。 [公共データ利用規約 PDL 1.0・個別条件](https://www.mlit.go.jp/link.html)。jp-rs-29-017の市町村を奈良市へ訂正。実在駅のlat/lonはnull。 |
+| 独立座標DB `coordinates.odbl.json` | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) ／ [道の駅ノート](https://michinoeki.puchi-tool.com/about/)（OSM照合・抽出）／ みちめぐり・村上徹（既存ID照合・加工）。[取得元](https://michinoeki.puchi-tool.com/search-index.json)、取得日2027-01-02、OSM抽出日未確認。 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)・[原文](ODbL-LICENSE.txt)。 |
+| 架空4地点・ラリー2種 | 独自作成、試用専用。実在施設・実ラリーではない。 |
+| 背景地図 | [国土地理院](https://maps.gsi.go.jp/development/ichiran.html)（追加出典・[測量成果利用手続](https://www.gsi.go.jp/LAW/2930-index.html)）、© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)、[VersaTiles](https://versatiles.org/terms/)。地図パック非同梱。 |
+| 独自コード | [MIT](LICENSE)。上記データ及び第三者ライブラリにMITを適用しない。 |
+| PMTiles JS | BSD-3-Clause（[ライセンス](PMTiles-LICENSE.txt)）。 |
 
-| 収録内容 | 原典・ライセンス | 加工・確認 |
-|---|---|---|
-| 全国登録道の駅 1,234駅 | [国土交通省 登録一覧](https://www.mlit.go.jp/road/Michi-no-Eki/list.html)（2026-09-04）／[国交省サイト利用条件・PDL 1.0](https://www.mlit.go.jp/link.html) | R2.13の取得監査から名称・都道府県・市区町村・登録回・年月・独自既存IDのみ抽出。原本のExcelや第三者のURL・住所・座標等を再配布しない。2027-01-01に原本Excel（2026-09-04版）を取得し、1234行の5項目が全件一致（空白・全半角正規化）。別個の利用制限注記・コメントは検出されず、国交省サイトのPDL 1.0を適用する判断。第三者権利の例外に留意。営業状況は不明。 |
-| 福井県14駅の緯度・経度 | 福井県「道の駅」 [LinkData 原典](https://linkdata.org/work/rdf1s1947i/mitinoeki.html)（[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ja)）／[県オープンデータポータル](https://steam.fukui.jp/opendata/pref-fukui/datasets/kanko-gourmet-ec7de36e/) | 2027-01-01閲覧。原典15行中、登録名一致の14駅の座標だけを採用し一覧と突合。旧称「わかさ小浜」は今回は保留。旧資料時点の代表点であり現地確認なし。原典の基準年月未確認。加工者：みちめぐり（村上徹）。 |
-| 架空の施設4件・収集単位6件・ラリー2件 | みちめぐりによる独自作成 | 架空の名称・座標・ラリー編成。実在施設や押印場所ではない。 |
-| オンライン背景地図 | [地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)／[測量成果利用手続](https://www.gsi.go.jp/LAW/2930-index.html)、[VersaTiles 利用条件](https://versatiles.org/terms/)／[OpenStreetMap contributors・ODbL](https://www.openstreetmap.org/copyright) | 閲覧に必要なタイルを随時取得。タイル原本・オフライン地図パックは同梱しない。地図の出典表示を維持。VersaTilesの規約（2026-12-17改訂）はWebサイトでの無料利用を認め、アプリ・サーバーからの利用は運営者への通知を求める（許可・返信不要）。Pages版はWebサイト、単体HTMLのアプリ利用については通知を推奨。HTTP 429/Retry-Afterを尊重し通信を休止。大領域の先取り取得・中継CDN・負荷試験は行わない。地理院地図の広域表示の追加出典は下記。 |
-| PMTiles 4.3.0（ライブラリ） | BSD-3-Clause / Protomaps LLC | PMTiles-LICENSE.txt およびHTML内の権利表示。 |
-| みちめぐりコード・独自アイコン | MIT（LICENSE） | 外部データや第三者ライブラリにMITを適用しない。 |
+## ODbLデータの入手と分離
+[coordinates.odbl.json](coordinates.odbl.json) は派生座標DB全体（1,165件）であり追加費用なくダウンロードできる。配布ZIP・GitHub Pages版に付属し、単体HTMLでも設定 > アプリ情報のJSON保存ボタンで同じ全件データを取得できる。station_id で登録情報と実行時照合する。座標未収録69駅はnullとし、P35、GeoNLP、マッハーツール、旧福井県座標を補完に使わない。座標は代表点で、開業・移転・入口・現地精度は未保証。個人記録・架空ラリーは座標DBとは別。AI用施設リストJSONも実在駅座標を含まず、座標が必要な場合は独立JSONを取得してID照合する。座標DBおよびその派生DBの再利用・公開はODbLの条件に従う。登録情報・MITコード等のそれぞれの条件は維持する。
 
-### 地理院タイル広域表示の追加出典
-- 海岸線：United States. National Imagery and Mapping Agency, Vector Map Level 0 (VMAP0), 1997, USGS Information Services.
-- 海底地形：GEBCO Digital Atlas, BODC on behalf of IOC and IHO (2003), https://www.gebco.net ／海上保安庁許可第292502号（水路業務法第25条に基づく類似刊行物）。地理院タイル該当ズーム・範囲に限る。
-- [公式タイル別出典・条件](https://maps.gsi.go.jp/development/ichiran.html)。試用版の地理院タイル画像出力はズーム9以上に限定。画像保存時は地理院の出典・URL・加工施設情報の出典を画像に添付し、私的利用等と不特定多数への公開・配布で測量法上の手続が異なる場合があることを表示する。OSM画像には著作権ページURLとODbL表記を添付。
-
-### 収録しないもの
-P35由来の座標（GeoNLP、二次資料由来も含む）、第三者地図由来座標、関東道の駅スタンプラリーと群馬・茨城パスポートの実際の施設・設置関係・営業時間・マーク、行政区域加工データ、既存オフラインパック、個人記録。行政区域N03の除外はライセンス違反の判断ではなく、実ラリーを外したための試用版範囲限定である。
+地図表示・画像出力には出典を表示する。地理院地図の画像の公開・再配布は測量成果利用手続に留意。
